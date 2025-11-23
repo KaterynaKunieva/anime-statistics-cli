@@ -1,0 +1,5273 @@
+[
+  {
+    "title": "Tomorrow's Joe 2",
+    "author": "Tokyo Movie Shinsha",
+    "genres": "Drama, Sports",
+    "score": 8.73,
+    "year": 1980
+  },
+  {
+    "title": "Mushi-shi: Next Passage Part 2",
+    "author": "Artland",
+    "genres": "Adventure, Mystery, Slice of Life, Supernatural",
+    "score": 8.73,
+    "year": 2014
+  },
+  {
+    "title": "Vinland Saga",
+    "author": "Wit Studio",
+    "genres": "Action, Adventure, Drama",
+    "score": 8.74,
+    "year": 2019
+  },
+  {
+    "title": "Cowboy Bebop",
+    "author": "Sunrise",
+    "genres": "Action, Award Winning, Sci-Fi",
+    "score": 8.75,
+    "year": 1998
+  },
+  {
+    "title": "Monogatari Series: Second Season",
+    "author": "Shaft",
+    "genres": "Comedy, Mystery, Romance, Supernatural",
+    "score": 8.77,
+    "year": 2013
+  },
+  {
+    "title": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+    "author": "ufotable",
+    "genres": "Action, Fantasy",
+    "score": 8.76,
+    "year": 2022
+  },
+  {
+    "title": "Attack on Titan: Final Season Part 2",
+    "author": "MAPPA",
+    "genres": "Action, Drama, Suspense",
+    "score": 8.76,
+    "year": 2022
+  },
+  {
+    "title": "Attack on Titan: Final Season",
+    "author": "MAPPA",
+    "genres": "Action, Drama, Suspense",
+    "score": 8.79,
+    "year": 2021
+  },
+  {
+    "title": "Mob Psycho 100 II",
+    "author": "Bones",
+    "genres": "Action, Comedy, Supernatural",
+    "score": 8.8,
+    "year": 2019
+  },
+  {
+    "title": "Gintama.: Silver Soul Arc",
+    "author": "Bandai Namco Pictures",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 8.81,
+    "year": 2018
+  },
+  {
+    "title": "Vinland Saga Season 2",
+    "author": "MAPPA",
+    "genres": "Action, Adventure, Drama",
+    "score": 8.81,
+    "year": 2023
+  },
+  {
+    "title": "Jujutsu Kaisen Season 2",
+    "author": "MAPPA",
+    "genres": "Action, Fantasy",
+    "score": 8.84,
+    "year": 2023
+  },
+  {
+    "title": "Monster",
+    "author": "Madhouse",
+    "genres": "Drama, Mystery, Suspense",
+    "score": 8.86,
+    "year": 2004
+  },
+  {
+    "title": "Gintama.: Silver Soul Arc - Second Half War",
+    "author": "Bandai Namco Pictures",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 8.88,
+    "year": 2018
+  },
+  {
+    "title": "Code Geass: Lelouch of the Rebellion R2",
+    "author": "Sunrise",
+    "genres": "Action, Award Winning, Drama, Sci-Fi",
+    "score": 8.91,
+    "year": 2008
+  },
+  {
+    "title": "The Dangers in My Heart Season 2",
+    "author": "Shin-Ei Animation",
+    "genres": "Comedy, Romance",
+    "score": 8.91,
+    "year": 2024
+  },
+  {
+    "title": "The Apothecary Diaries",
+    "author": "OLM",
+    "genres": "Drama, Mystery",
+    "score": 8.93,
+    "year": 2023
+  },
+  {
+    "title": "Clannad: After Story",
+    "author": "Kyoto Animation",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 8.93,
+    "year": 2008
+  },
+  {
+    "title": "Gintama",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 8.95,
+    "year": 2006
+  },
+  {
+    "title": "Gintama Season 5",
+    "author": "Bandai Namco Pictures",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 8.98,
+    "year": 2017
+  },
+  {
+    "title": "Fruits Basket: The Final Season",
+    "author": "TMS Entertainment",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 8.98,
+    "year": 2021
+  },
+  {
+    "title": "Kaguya-sama: Love is War - Ultra Romantic",
+    "author": "A-1 Pictures",
+    "genres": "Comedy, Romance",
+    "score": 9.01,
+    "year": 2022
+  },
+  {
+    "title": "Gintama: Enchousen",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 9.02,
+    "year": 2012
+  },
+  {
+    "title": "Bleach: Thousand-Year Blood War",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 9.02,
+    "year": 2022
+  },
+  {
+    "title": "Gintama Season 2",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 9.03,
+    "year": 2011
+  },
+  {
+    "title": "Hunter x Hunter",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 9.04,
+    "year": 2011
+  },
+  {
+    "title": "Attack on Titan Season 3 Part 2",
+    "author": "Wit Studio",
+    "genres": "Action, Drama, Suspense",
+    "score": 9.05,
+    "year": 2019
+  },
+  {
+    "title": "Gintama Season 4",
+    "author": "Bandai Namco Pictures",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 9.06,
+    "year": 2015
+  },
+  {
+    "title": "Steins;Gate",
+    "author": "White Fox",
+    "genres": "Drama, Sci-Fi, Suspense",
+    "score": 9.07,
+    "year": 2011
+  },
+  {
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "author": "Bones",
+    "genres": "Action, Adventure, Drama, Fantasy",
+    "score": 9.09,
+    "year": 2009
+  },
+  {
+    "title": "Frieren: Beyond Journey's End",
+    "author": "Madhouse",
+    "genres": "Adventure, Drama, Fantasy",
+    "score": 9.39,
+    "year": 2023
+  },
+  {
+    "title": "Bungo Stray Dogs 4",
+    "author": "Bones",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 8.45,
+    "year": 2023
+  },
+  {
+    "title": "Tomorrow's Joe",
+    "author": "Mushi Production",
+    "genres": "Drama, Sports",
+    "score": 8.31,
+    "year": 1970
+  },
+  {
+    "title": "Spice and Wolf II",
+    "author": "Brain's Base",
+    "genres": "Adventure, Fantasy, Romance",
+    "score": 8.31,
+    "year": 2009
+  },
+  {
+    "title": "Welcome to the N.H.K.",
+    "author": "Gonzo",
+    "genres": "Comedy, Drama, Romance, Suspense",
+    "score": 8.31,
+    "year": 2006
+  },
+  {
+    "title": "Natsume's Book of Friends",
+    "author": "Brain's Base",
+    "genres": "Slice of Life, Supernatural",
+    "score": 8.31,
+    "year": 2008
+  },
+  {
+    "title": "The Beast Player Erin",
+    "author": "Production I.G",
+    "genres": "Drama, Fantasy",
+    "score": 8.31,
+    "year": 2009
+  },
+  {
+    "title": "Katanagatari",
+    "author": "White Fox",
+    "genres": "Action, Adventure, Romance",
+    "score": 8.32,
+    "year": 2010
+  },
+  {
+    "title": "Given",
+    "author": "Lerche",
+    "genres": "Boys Love, Drama, Romance, Slice of Life",
+    "score": 8.33,
+    "year": 2019
+  },
+  {
+    "title": "Fate/stay night [Unlimited Blade Works] Season 2",
+    "author": "ufotable",
+    "genres": "Action, Fantasy, Supernatural",
+    "score": 8.32,
+    "year": 2015
+  },
+  {
+    "title": "Romeo and the Black Brothers",
+    "author": "Nippon Animation",
+    "genres": "Adventure, Drama",
+    "score": 8.33,
+    "year": 1995
+  },
+  {
+    "title": "Re:ZERO -Starting Life in Another World- Season 2",
+    "author": "White Fox",
+    "genres": "Drama, Fantasy, Suspense",
+    "score": 8.33,
+    "year": 2020
+  },
+  {
+    "title": "Psycho-Pass",
+    "author": "Production I.G",
+    "genres": "Action, Mystery, Sci-Fi, Suspense",
+    "score": 8.34,
+    "year": 2012
+  },
+  {
+    "title": "One Outs",
+    "author": "Madhouse",
+    "genres": "Sports, Suspense",
+    "score": 8.34,
+    "year": 2008
+  },
+  {
+    "title": "Parasyte: The Maxim",
+    "author": "Madhouse",
+    "genres": "Action, Horror, Sci-Fi, Suspense",
+    "score": 8.33,
+    "year": 2014
+  },
+  {
+    "title": "The Rose of Versailles",
+    "author": "Tokyo Movie Shinsha",
+    "genres": "Drama, Romance",
+    "score": 8.33,
+    "year": 1979
+  },
+  {
+    "title": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
+    "author": "8bit",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 8.33,
+    "year": 2021
+  },
+  {
+    "title": "Bakemonogatari",
+    "author": "Shaft",
+    "genres": "Mystery, Romance, Supernatural",
+    "score": 8.34,
+    "year": 2009
+  },
+  {
+    "title": "Initial D First Stage",
+    "author": "Gallop",
+    "genres": "Action, Drama",
+    "score": 8.34,
+    "year": 1998
+  },
+  {
+    "title": "Bakuman. Season 2",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Drama, Romance",
+    "score": 8.34,
+    "year": 2011
+  },
+  {
+    "title": "Dr. Stone: New World Part 2",
+    "author": "TMS Entertainment",
+    "genres": "Adventure, Comedy, Sci-Fi",
+    "score": 8.34,
+    "year": 2023
+  },
+  {
+    "title": "My Teen Romantic Comedy SNAFU Climax!",
+    "author": "feel.",
+    "genres": "Comedy, Romance",
+    "score": 8.35,
+    "year": 2020
+  },
+  {
+    "title": "Neon Genesis Evangelion",
+    "author": "Gainax",
+    "genres": "Action, Avant Garde, Award Winning, Drama, Sci-Fi, Suspense",
+    "score": 8.35,
+    "year": 1995
+  },
+  {
+    "title": "To Your Eternity",
+    "author": "Brain's Base",
+    "genres": "Adventure, Drama, Supernatural",
+    "score": 8.35,
+    "year": 2021
+  },
+  {
+    "title": "Solo Leveling",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.35,
+    "year": 2024
+  },
+  {
+    "title": "Baccano!",
+    "author": "Brain's Base",
+    "genres": "Action, Comedy, Mystery, Supernatural",
+    "score": 8.37,
+    "year": 2007
+  },
+  {
+    "title": "Cross Game",
+    "author": "SynergySP",
+    "genres": "Drama, Romance, Sports",
+    "score": 8.38,
+    "year": 2009
+  },
+  {
+    "title": "Mushoku Tensei: Jobless Reincarnation",
+    "author": "Studio Bind",
+    "genres": "Adventure, Drama, Ecchi, Fantasy",
+    "score": 8.37,
+    "year": 2021
+  },
+  {
+    "title": "Puella Magi Madoka Magica",
+    "author": "Shaft",
+    "genres": "Award Winning, Drama, Fantasy, Suspense",
+    "score": 8.37,
+    "year": 2011
+  },
+  {
+    "title": "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",
+    "author": "ufotable",
+    "genres": "Action, Fantasy",
+    "score": 8.37,
+    "year": 2021
+  },
+  {
+    "title": "Run with the Wind",
+    "author": "Production I.G",
+    "genres": "Drama, Sports",
+    "score": 8.38,
+    "year": 2018
+  },
+  {
+    "title": "The Eminence in Shadow Season 2",
+    "author": "Nexus",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 8.38,
+    "year": 2023
+  },
+  {
+    "title": "That Time I Got Reincarnated as a Slime Season 2",
+    "author": "8bit",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 8.38,
+    "year": 2021
+  },
+  {
+    "title": "Chihayafuru 2",
+    "author": "Madhouse",
+    "genres": "Drama, Slice of Life, Sports",
+    "score": 8.39,
+    "year": 2013
+  },
+  {
+    "title": "Land of the Lustrous",
+    "author": "Orange",
+    "genres": "Action, Drama, Fantasy, Mystery",
+    "score": 8.39,
+    "year": 2017
+  },
+  {
+    "title": "Vivy -Fluorite Eye's Song-",
+    "author": "Wit Studio",
+    "genres": "Action, Sci-Fi, Suspense",
+    "score": 8.4,
+    "year": 2021
+  },
+  {
+    "title": "Hunter x Hunter",
+    "author": "Nippon Animation",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.41,
+    "year": 1999
+  },
+  {
+    "title": "The Disastrous Life of Saiki K.",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Supernatural",
+    "score": 8.41,
+    "year": 2016
+  },
+  {
+    "title": "The Disastrous Life of Saiki K. 2",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Supernatural",
+    "score": 8.42,
+    "year": 2018
+  },
+  {
+    "title": "Mononoke",
+    "author": "Toei Animation",
+    "genres": "Fantasy, Horror, Mystery, Supernatural, Suspense",
+    "score": 8.43,
+    "year": 2007
+  },
+  {
+    "title": "Ghost in the Shell: Stand Alone Complex",
+    "author": "Production I.G",
+    "genres": "Action, Award Winning, Mystery, Sci-Fi",
+    "score": 8.42,
+    "year": 2002
+  },
+  {
+    "title": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
+    "author": "White Fox",
+    "genres": "Drama, Fantasy, Suspense",
+    "score": 8.43,
+    "year": 2021
+  },
+  {
+    "title": "JoJo's Bizarre Adventure: Stardust Crusaders - Battle in Egypt",
+    "author": "David Production",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 8.44,
+    "year": 2015
+  },
+  {
+    "title": "Golden Kamuy Season 3",
+    "author": "Geno Studio",
+    "genres": "Action, Adventure",
+    "score": 8.44,
+    "year": 2020
+  },
+  {
+    "title": "Zoku Owarimonogatari",
+    "author": "Shaft",
+    "genres": "Comedy, Mystery, Supernatural",
+    "score": 8.44,
+    "year": 2019
+  },
+  {
+    "title": "That Time I Got Reincarnated as a Slime Season 3",
+    "author": "8bit",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 8.45,
+    "year": 2024
+  },
+  {
+    "title": "Natsume's Book of Friends Season 3",
+    "author": "Brain's Base",
+    "genres": "Slice of Life, Supernatural",
+    "score": 8.57,
+    "year": 2011
+  },
+  {
+    "title": "Natsume's Book of Friends Season 5",
+    "author": "Shuka",
+    "genres": "Slice of Life, Supernatural",
+    "score": 8.57,
+    "year": 2016
+  },
+  {
+    "title": "JoJo's Bizarre Adventure: Golden Wind",
+    "author": "David Production",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 8.57,
+    "year": 2018
+  },
+  {
+    "title": "Berserk",
+    "author": "OLM",
+    "genres": "Action, Adventure, Drama, Fantasy, Horror",
+    "score": 8.58,
+    "year": 1997
+  },
+  {
+    "title": "Jujutsu Kaisen",
+    "author": "MAPPA",
+    "genres": "Action, Award Winning, Fantasy",
+    "score": 8.61,
+    "year": 2020
+  },
+  {
+    "title": "Attack on Titan Season 3",
+    "author": "Wit Studio",
+    "genres": "Action, Drama, Suspense",
+    "score": 8.62,
+    "year": 2018
+  },
+  {
+    "title": "Ping Pong the Animation",
+    "author": "Tatsunoko Production",
+    "genres": "Award Winning, Drama, Sports",
+    "score": 8.62,
+    "year": 2014
+  },
+  {
+    "title": "Natsume's Book of Friends Season 6",
+    "author": "Shuka",
+    "genres": "Slice of Life, Supernatural",
+    "score": 8.62,
+    "year": 2017
+  },
+  {
+    "title": "Death Note",
+    "author": "Madhouse",
+    "genres": "Supernatural, Suspense",
+    "score": 8.62,
+    "year": 2006
+  },
+  {
+    "title": "Gurren Lagann",
+    "author": "Gainax",
+    "genres": "Action, Adventure, Award Winning, Sci-Fi",
+    "score": 8.63,
+    "year": 2007
+  },
+  {
+    "title": "Your Lie in April",
+    "author": "A-1 Pictures",
+    "genres": "Drama, Romance",
+    "score": 8.64,
+    "year": 2014
+  },
+  {
+    "title": "Natsume's Book of Friends Season 4",
+    "author": "Brain's Base",
+    "genres": "Slice of Life, Supernatural",
+    "score": 8.64,
+    "year": 2012
+  },
+  {
+    "title": "Made in Abyss: The Golden City of the Scorching Sun",
+    "author": "Kinema Citrus",
+    "genres": "Adventure, Drama, Fantasy, Mystery, Sci-Fi",
+    "score": 8.64,
+    "year": 2022
+  },
+  {
+    "title": "Bungo Stray Dogs 5",
+    "author": "Bones",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 8.65,
+    "year": 2023
+  },
+  {
+    "title": "Made in Abyss",
+    "author": "Kinema Citrus",
+    "genres": "Adventure, Drama, Fantasy, Mystery, Sci-Fi",
+    "score": 8.66,
+    "year": 2017
+  },
+  {
+    "title": "Mushi-Shi",
+    "author": "Artland",
+    "genres": "Adventure, Mystery, Slice of Life, Supernatural",
+    "score": 8.66,
+    "year": 2005
+  },
+  {
+    "title": "Odd Taxi",
+    "author": "OLM",
+    "genres": "Award Winning, Drama, Mystery, Suspense",
+    "score": 8.7,
+    "year": 2021
+  },
+  {
+    "title": "Mushoku Tensei: Jobless Reincarnation Part 2",
+    "author": "Studio Bind",
+    "genres": "Adventure, Drama, Ecchi, Fantasy",
+    "score": 8.67,
+    "year": 2021
+  },
+  {
+    "title": "Violet Evergarden",
+    "author": "Kyoto Animation",
+    "genres": "Drama, Fantasy, Slice of Life",
+    "score": 8.68,
+    "year": 2018
+  },
+  {
+    "title": "[Oshi No Ko]",
+    "author": "Doga Kobo",
+    "genres": "Award Winning, Drama, Supernatural",
+    "score": 8.68,
+    "year": 2023
+  },
+  {
+    "title": "Mushi-shi: Next Passage Part 1",
+    "author": "Artland",
+    "genres": "Adventure, Mystery, Slice of Life, Supernatural",
+    "score": 8.69,
+    "year": 2014
+  },
+  {
+    "title": "Bleach: Thousand-Year Blood War - The Separation",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.69,
+    "year": 2023
+  },
+  {
+    "title": "Code Geass: Lelouch of the Rebellion",
+    "author": "Sunrise",
+    "genres": "Action, Award Winning, Drama, Sci-Fi",
+    "score": 8.7,
+    "year": 2006
+  },
+  {
+    "title": "86 Eighty-Six Part 2",
+    "author": "A-1 Pictures",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 8.7,
+    "year": 2021
+  },
+  {
+    "title": "Mob Psycho 100 III",
+    "author": "Bones",
+    "genres": "Action, Comedy, Supernatural",
+    "score": 8.71,
+    "year": 2022
+  },
+  {
+    "title": "Owarimonogatari",
+    "author": "Shaft",
+    "genres": "Comedy, Mystery, Supernatural",
+    "score": 8.45,
+    "year": 2015
+  },
+  {
+    "title": "Yu Yu Hakusho: Ghost Files",
+    "author": "Pierrot",
+    "genres": "Action, Fantasy",
+    "score": 8.46,
+    "year": 1992
+  },
+  {
+    "title": "One Piece",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.69,
+    "year": 1999
+  },
+  {
+    "title": "Chihayafuru 3",
+    "author": "Madhouse",
+    "genres": "Drama, Slice of Life, Sports",
+    "score": 8.47,
+    "year": 2019
+  },
+  {
+    "title": "Banana Fish",
+    "author": "MAPPA",
+    "genres": "Action, Adventure, Drama, Suspense",
+    "score": 8.48,
+    "year": 2018
+  },
+  {
+    "title": "Rainbow",
+    "author": "Madhouse",
+    "genres": "Drama, Suspense",
+    "score": 8.47,
+    "year": 2010
+  },
+  {
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "author": "ufotable",
+    "genres": "Action, Award Winning, Fantasy",
+    "score": 8.47,
+    "year": 2019
+  },
+  {
+    "title": "Aria the Origination",
+    "author": "HAL Film Maker",
+    "genres": "Fantasy, Sci-Fi, Slice of Life",
+    "score": 8.48,
+    "year": 2008
+  },
+  {
+    "title": "Assassination Classroom Second Season",
+    "author": "Lerche",
+    "genres": "Action, Comedy",
+    "score": 8.48,
+    "year": 2016
+  },
+  {
+    "title": "Mob Psycho 100",
+    "author": "Bones",
+    "genres": "Action, Comedy, Supernatural",
+    "score": 8.48,
+    "year": 2016
+  },
+  {
+    "title": "Summer Time Rendering",
+    "author": "OLM",
+    "genres": "Mystery, Supernatural, Suspense",
+    "score": 8.49,
+    "year": 2022
+  },
+  {
+    "title": "The Promised Neverland",
+    "author": "CloverWorks",
+    "genres": "Fantasy, Mystery, Sci-Fi, Suspense",
+    "score": 8.5,
+    "year": 2019
+  },
+  {
+    "title": "JoJo's Bizarre Adventure: Diamond Is Unbreakable",
+    "author": "David Production",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 8.5,
+    "year": 2016
+  },
+  {
+    "title": "One Punch Man",
+    "author": "Madhouse",
+    "genres": "Action, Comedy",
+    "score": 8.5,
+    "year": 2015
+  },
+  {
+    "title": "Samurai Champloo",
+    "author": "Manglobe",
+    "genres": "Action, Adventure, Comedy",
+    "score": 8.5,
+    "year": 2004
+  },
+  {
+    "title": "Ranking of Kings",
+    "author": "Wit Studio",
+    "genres": "Adventure, Fantasy",
+    "score": 8.51,
+    "year": 2021
+  },
+  {
+    "title": "Attack on Titan Season 2",
+    "author": "Wit Studio",
+    "genres": "Action, Drama, Suspense",
+    "score": 8.51,
+    "year": 2017
+  },
+  {
+    "title": "Chainsaw Man",
+    "author": "MAPPA",
+    "genres": "Action, Fantasy",
+    "score": 8.51,
+    "year": 2022
+  },
+  {
+    "title": "Gintama.: Slip Arc",
+    "author": "Bandai Namco Pictures",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 8.52,
+    "year": 2017
+  },
+  {
+    "title": "Ghost in the Shell: Stand Alone Complex 2nd GIG",
+    "author": "Production I.G",
+    "genres": "Action, Mystery, Sci-Fi",
+    "score": 8.52,
+    "year": 2004
+  },
+  {
+    "title": "A Place Further Than The Universe",
+    "author": "Madhouse",
+    "genres": "Adventure, Comedy, Drama",
+    "score": 8.52,
+    "year": 2018
+  },
+  {
+    "title": "Steins;Gate 0",
+    "author": "White Fox",
+    "genres": "Drama, Sci-Fi, Suspense",
+    "score": 8.52,
+    "year": 2018
+  },
+  {
+    "title": "Bakuman. Season 3",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Drama, Romance",
+    "score": 8.53,
+    "year": 2012
+  },
+  {
+    "title": "Natsume's Book of Friends Season 2",
+    "author": "Brain's Base",
+    "genres": "Slice of Life, Supernatural",
+    "score": 8.54,
+    "year": 2009
+  },
+  {
+    "title": "Spy x Family",
+    "author": "Wit Studio & CloverWorks",
+    "genres": "Action, Award Winning, Comedy",
+    "score": 8.68,
+    "year": 2022
+  },
+  {
+    "title": "Attack on Titan",
+    "author": "Wit Studio",
+    "genres": "Action, Award Winning, Drama, Suspense",
+    "score": 8.54,
+    "year": 2013
+  },
+  {
+    "title": "Fruits Basket 2nd Season",
+    "author": "TMS Entertainment",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 8.55,
+    "year": 2020
+  },
+  {
+    "title": "Fate/Zero Season 2",
+    "author": "ufotable",
+    "genres": "Action, Fantasy, Supernatural",
+    "score": 8.55,
+    "year": 2012
+  },
+  {
+    "title": "Nana",
+    "author": "Madhouse",
+    "genres": "Drama, Romance, Slice of Life",
+    "score": 8.54,
+    "year": 2006
+  },
+  {
+    "title": "The Tatami Galaxy",
+    "author": "Madhouse",
+    "genres": "Award Winning, Comedy, Mystery, Romance, Suspense",
+    "score": 8.56,
+    "year": 2010
+  },
+  {
+    "title": "Bungo Stray Dogs 3",
+    "author": "Bones",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 8.21,
+    "year": 2019
+  },
+  {
+    "title": "Spice and Wolf",
+    "author": "Imagin",
+    "genres": "Adventure, Fantasy, Romance",
+    "score": 8.22,
+    "year": 2008
+  },
+  {
+    "title": "Kamisama Kiss Season 2",
+    "author": "TMS Entertainment",
+    "genres": "Comedy, Fantasy, Romance",
+    "score": 8.22,
+    "year": 2015
+  },
+  {
+    "title": "Trigun",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Sci-Fi",
+    "score": 8.22,
+    "year": 1998
+  },
+  {
+    "title": "Heavenly Delusion",
+    "author": "Production I.G",
+    "genres": "Adventure, Mystery, Sci-Fi",
+    "score": 8.22,
+    "year": 2023
+  },
+  {
+    "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+    "author": "CloverWorks",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 8.23,
+    "year": 2018
+  },
+  {
+    "title": "Re:ZERO -Starting Life in Another World-",
+    "author": "White Fox",
+    "genres": "Drama, Fantasy, Suspense",
+    "score": 8.23,
+    "year": 2016
+  },
+  {
+    "title": "Nodame Cantabile Finale",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Romance",
+    "score": 8.23,
+    "year": 2010
+  },
+  {
+    "title": "Mushoku Tensei: Jobless Reincarnation Season 2 Part 2",
+    "author": "Studio Bind",
+    "genres": "Adventure, Drama, Ecchi, Fantasy",
+    "score": 8.42,
+    "year": 2024
+  },
+  {
+    "title": "Mobile Suit Gundam: Iron-Blooded Orphans 2nd Season",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 8.23,
+    "year": 2016
+  },
+  {
+    "title": "Tanoshii Muumin Ikka",
+    "author": "Telescreen",
+    "genres": "Adventure, Fantasy, Slice of Life",
+    "score": 8.24,
+    "year": 1990
+  },
+  {
+    "title": "Golden Kamuy Season 2",
+    "author": "Geno Studio",
+    "genres": "Action, Adventure",
+    "score": 8.24,
+    "year": 2018
+  },
+  {
+    "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2",
+    "author": "J.C.Staff",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.24,
+    "year": 2023
+  },
+  {
+    "title": "Dororo",
+    "author": "Tezuka Productions",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 8.24,
+    "year": 2019
+  },
+  {
+    "title": "The Dangers in My Heart",
+    "author": "Shin-Ei Animation",
+    "genres": "Comedy, Romance",
+    "score": 8.25,
+    "year": 2023
+  },
+  {
+    "title": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+    "author": "ufotable",
+    "genres": "Action, Fantasy",
+    "score": 8.25,
+    "year": 2023
+  },
+  {
+    "title": "World Trigger 3rd Season",
+    "author": "Toei Animation",
+    "genres": "Action, Sci-Fi",
+    "score": 8.26,
+    "year": 2021
+  },
+  {
+    "title": "Spy x Family Part 2",
+    "author": "Wit Studio",
+    "genres": "Action, Comedy",
+    "score": 8.26,
+    "year": 2022
+  },
+  {
+    "title": "Space Dandy 2nd Season",
+    "author": "Bones",
+    "genres": "Comedy, Sci-Fi",
+    "score": 8.26,
+    "year": 2014
+  },
+  {
+    "title": "Planetes",
+    "author": "Sunrise",
+    "genres": "Award Winning, Drama, Romance, Sci-Fi",
+    "score": 8.27,
+    "year": 2003
+  },
+  {
+    "title": "Nodame Cantabile",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Drama, Romance, Slice of Life",
+    "score": 8.27,
+    "year": 2007
+  },
+  {
+    "title": "KonoSuba: God's Blessing on This Wonderful World! 2",
+    "author": "Studio Deen",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 8.26,
+    "year": 2017
+  },
+  {
+    "title": "Miss Kobayashi's Dragon Maid S",
+    "author": "Kyoto Animation",
+    "genres": "Fantasy, Slice of Life",
+    "score": 8.26,
+    "year": 2021
+  },
+  {
+    "title": "Spice and Wolf: Merchant Meets the Wise Wolf",
+    "author": "Passione",
+    "genres": "Adventure, Drama, Fantasy, Romance",
+    "score": 8.27,
+    "year": 2024
+  },
+  {
+    "title": "Naruto Shippuden",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.27,
+    "year": 2007
+  },
+  {
+    "title": "Shirobako",
+    "author": "P.A. Works",
+    "genres": "Award Winning, Comedy, Drama",
+    "score": 8.29,
+    "year": 2014
+  },
+  {
+    "title": "From the New World",
+    "author": "A-1 Pictures",
+    "genres": "Drama, Fantasy, Horror, Mystery, Sci-Fi, Suspense",
+    "score": 8.27,
+    "year": 2012
+  },
+  {
+    "title": "Fate/Zero",
+    "author": "ufotable",
+    "genres": "Action, Fantasy, Supernatural",
+    "score": 8.27,
+    "year": 2011
+  },
+  {
+    "title": "Dr. Stone",
+    "author": "TMS Entertainment",
+    "genres": "Adventure, Comedy, Sci-Fi",
+    "score": 8.29,
+    "year": 2019
+  },
+  {
+    "title": "Mushoku Tensei: Jobless Reincarnation Season 2",
+    "author": "Studio Bind",
+    "genres": "Adventure, Drama, Ecchi, Fantasy",
+    "score": 8.28,
+    "year": 2023
+  },
+  {
+    "title": "Kino's Journey",
+    "author": "A.C.G.T.",
+    "genres": "Adventure, Drama, Fantasy",
+    "score": 8.28,
+    "year": 2003
+  },
+  {
+    "title": "Moriarty the Patriot Part 2",
+    "author": "Production I.G",
+    "genres": "Mystery, Suspense",
+    "score": 8.28,
+    "year": 2021
+  },
+  {
+    "title": "Beck: Mongolian Chop Squad",
+    "author": "Madhouse",
+    "genres": "Comedy, Drama",
+    "score": 8.29,
+    "year": 2004
+  },
+  {
+    "title": "86 Eighty-Six",
+    "author": "A-1 Pictures",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 8.29,
+    "year": 2021
+  },
+  {
+    "title": "Rurouni Kenshin",
+    "author": "Gallop",
+    "genres": "Action, Comedy, Romance",
+    "score": 8.29,
+    "year": 1996
+  },
+  {
+    "title": "The Eminence in Shadow",
+    "author": "Nexus",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 8.29,
+    "year": 2022
+  },
+  {
+    "title": "Kids on the Slope",
+    "author": "Tezuka Productions",
+    "genres": "Drama, Romance",
+    "score": 8.3,
+    "year": 2012
+  },
+  {
+    "title": "Erased",
+    "author": "A-1 Pictures",
+    "genres": "Mystery, Supernatural, Suspense",
+    "score": 8.3,
+    "year": 2016
+  },
+  {
+    "title": "Anohana: The Flower We Saw That Day",
+    "author": "A-1 Pictures",
+    "genres": "Drama, Supernatural",
+    "score": 8.3,
+    "year": 2011
+  },
+  {
+    "title": "Gankutsuou: The Count of Monte Cristo",
+    "author": "Gonzo",
+    "genres": "Award Winning, Drama, Mystery, Sci-Fi, Supernatural, Suspense",
+    "score": 8.13,
+    "year": 2004
+  },
+  {
+    "title": "Keep Your Hands Off Eizouken!",
+    "author": "Science SARU",
+    "genres": "Adventure, Award Winning, Comedy",
+    "score": 8.13,
+    "year": 2020
+  },
+  {
+    "title": "Buddy Daddies",
+    "author": "P.A. Works",
+    "genres": "Action, Comedy",
+    "score": 8.13,
+    "year": 2023
+  },
+  {
+    "title": "Black Clover",
+    "author": "Pierrot",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 8.13,
+    "year": 2017
+  },
+  {
+    "title": "That Time I Got Reincarnated as a Slime",
+    "author": "8bit",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 8.14,
+    "year": 2018
+  },
+  {
+    "title": "Food Wars! Shokugeki no Soma",
+    "author": "J.C.Staff",
+    "genres": "Ecchi, Gourmet",
+    "score": 8.14,
+    "year": 2015
+  },
+  {
+    "title": "Princess Tutu",
+    "author": "HAL Film Maker",
+    "genres": "Comedy, Drama, Fantasy, Mystery, Romance",
+    "score": 8.13,
+    "year": 2002
+  },
+  {
+    "title": "Ya Boy Kongming!",
+    "author": "P.A. Works",
+    "genres": "Comedy, Supernatural",
+    "score": 8.14,
+    "year": 2022
+  },
+  {
+    "title": "Nisemonogatari",
+    "author": "Shaft",
+    "genres": "Comedy, Ecchi, Mystery, Supernatural",
+    "score": 8.14,
+    "year": 2012
+  },
+  {
+    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+    "author": "Sunrise",
+    "genres": "Action, Sci-Fi",
+    "score": 8.13,
+    "year": 2019
+  },
+  {
+    "title": "Kaiba",
+    "author": "Madhouse",
+    "genres": "Adventure, Avant Garde, Award Winning, Mystery, Romance, Sci-Fi",
+    "score": 8.14,
+    "year": 2008
+  },
+  {
+    "title": "Noragami Aragoto",
+    "author": "Bones",
+    "genres": "Action, Fantasy",
+    "score": 8.15,
+    "year": 2015
+  },
+  {
+    "title": "Dr. Stone: New World",
+    "author": "TMS Entertainment",
+    "genres": "Adventure, Comedy, Sci-Fi",
+    "score": 8.15,
+    "year": 2023
+  },
+  {
+    "title": "Death Parade",
+    "author": "Madhouse",
+    "genres": "Drama, Supernatural, Suspense",
+    "score": 8.16,
+    "year": 2015
+  },
+  {
+    "title": "Dr. Stone: Stone Wars",
+    "author": "TMS Entertainment",
+    "genres": "Adventure, Comedy, Sci-Fi",
+    "score": 8.17,
+    "year": 2021
+  },
+  {
+    "title": "Ouran High School Host Club",
+    "author": "Bones",
+    "genres": "Comedy, Romance",
+    "score": 8.16,
+    "year": 2006
+  },
+  {
+    "title": "A Certain Scientific Railgun T",
+    "author": "J.C.Staff",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 8.16,
+    "year": 2020
+  },
+  {
+    "title": "Moriarty the Patriot",
+    "author": "Production I.G",
+    "genres": "Mystery, Suspense",
+    "score": 8.17,
+    "year": 2020
+  },
+  {
+    "title": "Initial D Second Stage",
+    "author": "Pastel",
+    "genres": "Action, Drama",
+    "score": 8.17,
+    "year": 1999
+  },
+  {
+    "title": "Initial D Fourth Stage",
+    "author": "A.C.G.T.",
+    "genres": "Action, Drama",
+    "score": 8.16,
+    "year": 2004
+  },
+  {
+    "title": "Higurashi: When They Cry – Kai",
+    "author": "Studio Deen",
+    "genres": "Horror, Mystery, Supernatural, Suspense",
+    "score": 8.17,
+    "year": 2007
+  },
+  {
+    "title": "Dragon Ball Z",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 8.17,
+    "year": 1989
+  },
+  {
+    "title": "Cardcaptor Sakura",
+    "author": "Madhouse",
+    "genres": "Adventure, Comedy, Drama, Fantasy, Romance",
+    "score": 8.16,
+    "year": 1998
+  },
+  {
+    "title": "Aria the Natural",
+    "author": "HAL Film Maker",
+    "genres": "Fantasy, Sci-Fi, Slice of Life",
+    "score": 8.18,
+    "year": 2006
+  },
+  {
+    "title": "Case Closed",
+    "author": "TMS Entertainment",
+    "genres": "Adventure, Comedy, Mystery",
+    "score": 8.17,
+    "year": 1996
+  },
+  {
+    "title": "K-ON! Season 2",
+    "author": "Kyoto Animation",
+    "genres": "Award Winning, Comedy",
+    "score": 8.17,
+    "year": 2010
+  },
+  {
+    "title": "Little Busters! ~Refrain~",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Drama, Romance, Supernatural",
+    "score": 8.18,
+    "year": 2013
+  },
+  {
+    "title": "Fate/stay night [Unlimited Blade Works]",
+    "author": "ufotable",
+    "genres": "Action, Fantasy, Supernatural",
+    "score": 8.18,
+    "year": 2014
+  },
+  {
+    "title": "Chihayafuru",
+    "author": "Madhouse",
+    "genres": "Drama, Slice of Life, Sports",
+    "score": 8.18,
+    "year": 2011
+  },
+  {
+    "title": "Bungo Stray Dogs 2",
+    "author": "Bones",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 8.18,
+    "year": 2016
+  },
+  {
+    "title": "Bakuman.",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Drama, Romance",
+    "score": 8.19,
+    "year": 2010
+  },
+  {
+    "title": "Honey and Clover II",
+    "author": "J.C.Staff",
+    "genres": "Drama, Romance",
+    "score": 8.19,
+    "year": 2006
+  },
+  {
+    "title": "Symphogear XV",
+    "author": "Satelight",
+    "genres": "Action, Sci-Fi",
+    "score": 8.19,
+    "year": 2019
+  },
+  {
+    "title": "Megalobox 2: Nomad",
+    "author": "TMS Entertainment",
+    "genres": "Sci-Fi, Sports",
+    "score": 8.19,
+    "year": 2021
+  },
+  {
+    "title": "My Teen Romantic Comedy SNAFU TOO!",
+    "author": "feel.",
+    "genres": "Comedy, Romance",
+    "score": 8.2,
+    "year": 2015
+  },
+  {
+    "title": "The Case Study of Vanitas Part 2",
+    "author": "Bones",
+    "genres": "Action, Fantasy, Mystery",
+    "score": 8.2,
+    "year": 2022
+  },
+  {
+    "title": "InuYasha: The Final Act",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Fantasy, Romance",
+    "score": 8.2,
+    "year": 2009
+  },
+  {
+    "title": "Maison Ikkoku",
+    "author": "Studio Deen",
+    "genres": "Comedy, Drama, Romance",
+    "score": 8.2,
+    "year": 1986
+  },
+  {
+    "title": "Magi: The Kingdom of Magic",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.22,
+    "year": 2013
+  },
+  {
+    "title": "xxxHOLiC◆Kei",
+    "author": "Production I.G",
+    "genres": "Comedy, Drama, Mystery, Supernatural",
+    "score": 8.21,
+    "year": 2008
+  },
+  {
+    "title": "Girls' Last Tour",
+    "author": "White Fox",
+    "genres": "Adventure, Mystery, Sci-Fi, Slice of Life",
+    "score": 8.21,
+    "year": 2017
+  },
+  {
+    "title": "Revolutionary Girl Utena",
+    "author": "J.C.Staff",
+    "genres": "Award Winning, Drama, Fantasy, Mystery, Suspense",
+    "score": 8.21,
+    "year": 1997
+  },
+  {
+    "title": "Great Pretender",
+    "author": "Wit Studio",
+    "genres": "Action, Adventure, Mystery",
+    "score": 8.23,
+    "year": 2020
+  },
+  {
+    "title": "Fruits Basket 1st Season",
+    "author": "TMS Entertainment",
+    "genres": "Drama, Fantasy, Romance, Supernatural",
+    "score": 8.21,
+    "year": 2019
+  },
+  {
+    "title": "No Game, No Life",
+    "author": "Madhouse",
+    "genres": "Comedy, Ecchi, Fantasy",
+    "score": 8.06,
+    "year": 2014
+  },
+  {
+    "title": "Ninja Kamui",
+    "author": "E&H Production",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 8.06,
+    "year": 2024
+  },
+  {
+    "title": "The Ancient Magus' Bride",
+    "author": "Wit Studio",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 8.06,
+    "year": 2017
+  },
+  {
+    "title": "Black Butler: Book of Circus",
+    "author": "A-1 Pictures",
+    "genres": "Action, Fantasy, Mystery",
+    "score": 8.06,
+    "year": 2014
+  },
+  {
+    "title": "Angel Beats!",
+    "author": "P.A. Works",
+    "genres": "Drama, Supernatural",
+    "score": 8.07,
+    "year": 2010
+  },
+  {
+    "title": "Toradora!",
+    "author": "J.C.Staff",
+    "genres": "Drama, Romance",
+    "score": 8.09,
+    "year": 2008
+  },
+  {
+    "title": "Spy x Family Season 2",
+    "author": "Wit Studio",
+    "genres": "Action, Comedy",
+    "score": 8.07,
+    "year": 2023
+  },
+  {
+    "title": "The Pet Girl of Sakurasou",
+    "author": "J.C.Staff",
+    "genres": "Drama, Romance",
+    "score": 8.07,
+    "year": 2012
+  },
+  {
+    "title": "Kodocha",
+    "author": "Gallop",
+    "genres": "Comedy, Drama, Romance",
+    "score": 8.07,
+    "year": 1996
+  },
+  {
+    "title": "Hyouka",
+    "author": "Kyoto Animation",
+    "genres": "Mystery, Slice of Life",
+    "score": 8.08,
+    "year": 2012
+  },
+  {
+    "title": "Hikaru no Go",
+    "author": "Pierrot",
+    "genres": "Comedy, Drama, Supernatural",
+    "score": 8.07,
+    "year": 2001
+  },
+  {
+    "title": "City Hunter 2",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Mystery",
+    "score": 8.07,
+    "year": 1988
+  },
+  {
+    "title": "To Your Eternity Season 2",
+    "author": "Drive",
+    "genres": "Adventure, Drama, Supernatural",
+    "score": 8.08,
+    "year": 2022
+  },
+  {
+    "title": "Assassination Classroom",
+    "author": "Lerche",
+    "genres": "Action, Comedy",
+    "score": 8.08,
+    "year": 2015
+  },
+  {
+    "title": "The Eccentric Family 2",
+    "author": "P.A. Works",
+    "genres": "Comedy, Drama, Fantasy",
+    "score": 8.08,
+    "year": 2017
+  },
+  {
+    "title": "Skip Beat!",
+    "author": "HAL Film Maker",
+    "genres": "Comedy, Drama, Romance",
+    "score": 8.09,
+    "year": 2008
+  },
+  {
+    "title": "Food Wars! The Second Plate",
+    "author": "J.C.Staff",
+    "genres": "Ecchi, Gourmet",
+    "score": 8.08,
+    "year": 2016
+  },
+  {
+    "title": "Overlord IV",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy, Supernatural",
+    "score": 8.2,
+    "year": 2022
+  },
+  {
+    "title": "Mobile Suit Gundam 00: Second Season",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 8.08,
+    "year": 2008
+  },
+  {
+    "title": "Astra Lost in Space",
+    "author": "Lerche",
+    "genres": "Adventure, Award Winning, Mystery, Sci-Fi, Suspense",
+    "score": 8.08,
+    "year": 2019
+  },
+  {
+    "title": "Serial Experiments Lain",
+    "author": "Triangle Staff",
+    "genres": "Avant Garde, Award Winning, Drama, Mystery, Sci-Fi, Supernatural, Suspense",
+    "score": 8.09,
+    "year": 1998
+  },
+  {
+    "title": "Terror in Resonance",
+    "author": "MAPPA",
+    "genres": "Mystery, Suspense",
+    "score": 8.09,
+    "year": 2014
+  },
+  {
+    "title": "Shangri-La Frontier",
+    "author": "C2C",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.1,
+    "year": 2023
+  },
+  {
+    "title": "KonoSuba: God's Blessing on This Wonderful World!",
+    "author": "Studio Deen",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 8.1,
+    "year": 2016
+  },
+  {
+    "title": "Kamisama Kiss",
+    "author": "TMS Entertainment",
+    "genres": "Comedy, Fantasy, Romance",
+    "score": 8.1,
+    "year": 2012
+  },
+  {
+    "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
+    "author": "David Production",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 8.1,
+    "year": 2014
+  },
+  {
+    "title": "Initial D Fifth Stage",
+    "author": "SynergySP",
+    "genres": "Action, Drama",
+    "score": 8.09,
+    "year": 2012
+  },
+  {
+    "title": "Durarara!!",
+    "author": "Brain's Base",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 8.11,
+    "year": 2010
+  },
+  {
+    "title": "Hell's Paradise",
+    "author": "MAPPA",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.11,
+    "year": 2023
+  },
+  {
+    "title": "Fullmetal Alchemist",
+    "author": "Bones",
+    "genres": "Action, Adventure, Award Winning, Drama, Fantasy",
+    "score": 8.11,
+    "year": 2003
+  },
+  {
+    "title": "Classroom of the Elite II",
+    "author": "Lerche",
+    "genres": "Drama, Suspense",
+    "score": 8.11,
+    "year": 2022
+  },
+  {
+    "title": "Future Boy Conan",
+    "author": "Nippon Animation",
+    "genres": "Adventure, Drama, Sci-Fi",
+    "score": 8.11,
+    "year": 1978
+  },
+  {
+    "title": "Mobile Suit Gundam 00",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 8.11,
+    "year": 2007
+  },
+  {
+    "title": "Reborn!",
+    "author": "Artland",
+    "genres": "Action, Comedy",
+    "score": 8.12,
+    "year": 2006
+  },
+  {
+    "title": "Moribito - Guardian of the Spirit",
+    "author": "Production I.G",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.13,
+    "year": 2007
+  },
+  {
+    "title": "Nodame Cantabile: Paris-hen",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Romance",
+    "score": 8.13,
+    "year": 2008
+  },
+  {
+    "title": "Lupin the Third Part 5",
+    "author": "Telecom Animation Film",
+    "genres": "Action, Adventure, Comedy, Mystery",
+    "score": 8.13,
+    "year": 2018
+  },
+  {
+    "title": "Hinamatsuri",
+    "author": "feel.",
+    "genres": "Comedy, Supernatural",
+    "score": 8.13,
+    "year": 2018
+  },
+  {
+    "title": "Golden Kamuy Season 4",
+    "author": "Brain's Base",
+    "genres": "Action, Adventure",
+    "score": 8.13,
+    "year": 2022
+  },
+  {
+    "title": "Honey and Clover",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Drama, Romance",
+    "score": 7.99,
+    "year": 2005
+  },
+  {
+    "title": "Clannad",
+    "author": "Kyoto Animation",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 8.0,
+    "year": 2007
+  },
+  {
+    "title": "Food Wars! The Third Plate",
+    "author": "J.C.Staff",
+    "genres": "Ecchi, Gourmet",
+    "score": 7.99,
+    "year": 2017
+  },
+  {
+    "title": "Naruto",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.99,
+    "year": 2002
+  },
+  {
+    "title": "Kimi ni Todoke: From Me to You Season 2",
+    "author": "Production I.G",
+    "genres": "Drama, Romance",
+    "score": 7.99,
+    "year": 2011
+  },
+  {
+    "title": "The World God Only Knows: Goddesses",
+    "author": "Manglobe",
+    "genres": "Comedy, Romance, Supernatural",
+    "score": 7.99,
+    "year": 2013
+  },
+  {
+    "title": "Maid Sama!",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Romance",
+    "score": 8.0,
+    "year": 2010
+  },
+  {
+    "title": "Hug tto! Precure",
+    "author": "Toei Animation",
+    "genres": "Action, Fantasy",
+    "score": 8.0,
+    "year": 2018
+  },
+  {
+    "title": "ef - a tale of melodies.",
+    "author": "Shaft",
+    "genres": "Drama, Mystery, Romance, Supernatural",
+    "score": 8.0,
+    "year": 2008
+  },
+  {
+    "title": "Zombie Land Saga Revenge",
+    "author": "MAPPA",
+    "genres": "Comedy, Supernatural",
+    "score": 8.0,
+    "year": 2021
+  },
+  {
+    "title": "Classroom of the Elite III",
+    "author": "Lerche",
+    "genres": "Drama, Suspense",
+    "score": 8.0,
+    "year": 2024
+  },
+  {
+    "title": "My Teen Romantic Comedy SNAFU",
+    "author": "Brain's Base",
+    "genres": "Comedy, Romance",
+    "score": 8.0,
+    "year": 2013
+  },
+  {
+    "title": "Touch",
+    "author": "Group TAC",
+    "genres": "Drama, Romance, Sports",
+    "score": 8.0,
+    "year": 1985
+  },
+  {
+    "title": "Tokyo Magnitude 8.0",
+    "author": "Bones",
+    "genres": "Award Winning, Drama",
+    "score": 8.02,
+    "year": 2009
+  },
+  {
+    "title": "A Certain Scientific Railgun S",
+    "author": "J.C.Staff",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 8.01,
+    "year": 2013
+  },
+  {
+    "title": "Shadows House 2nd Season",
+    "author": "CloverWorks",
+    "genres": "Fantasy, Mystery",
+    "score": 8.01,
+    "year": 2022
+  },
+  {
+    "title": "Magi: The Labyrinth of Magic",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.02,
+    "year": 2012
+  },
+  {
+    "title": "Kimi ni Todoke: From Me to You",
+    "author": "Production I.G",
+    "genres": "Drama, Romance",
+    "score": 8.01,
+    "year": 2009
+  },
+  {
+    "title": "Delicious in Dungeon",
+    "author": "Trigger",
+    "genres": "Comedy, Fantasy, Gourmet",
+    "score": 8.01,
+    "year": 2024
+  },
+  {
+    "title": "D.Gray-man",
+    "author": "TMS Entertainment",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 8.02,
+    "year": 2006
+  },
+  {
+    "title": "Silver Fang",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Drama",
+    "score": 8.02,
+    "year": 1986
+  },
+  {
+    "title": "Full Metal Panic? Fumoffu",
+    "author": "Kyoto Animation",
+    "genres": "Action, Comedy",
+    "score": 8.03,
+    "year": 2003
+  },
+  {
+    "title": "Slayers Next",
+    "author": "E&G Films",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 8.02,
+    "year": 1996
+  },
+  {
+    "title": "Tales of Saiunkoku",
+    "author": "Madhouse",
+    "genres": "Adventure, Fantasy, Romance",
+    "score": 8.02,
+    "year": 2007
+  },
+  {
+    "title": "The Twelve Kingdoms",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 8.02,
+    "year": 2002
+  },
+  {
+    "title": "Lovely Complex",
+    "author": "Toei Animation",
+    "genres": "Comedy, Romance",
+    "score": 8.03,
+    "year": 2007
+  },
+  {
+    "title": "Kill la Kill",
+    "author": "Trigger",
+    "genres": "Action, Comedy, Ecchi, Fantasy",
+    "score": 8.04,
+    "year": 2013
+  },
+  {
+    "title": "Den-noh Coil",
+    "author": "Madhouse",
+    "genres": "Adventure, Award Winning, Drama, Mystery, Sci-Fi",
+    "score": 8.03,
+    "year": 2007
+  },
+  {
+    "title": "Yona of the Dawn",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy, Romance",
+    "score": 8.03,
+    "year": 2014
+  },
+  {
+    "title": "Gosick",
+    "author": "Bones",
+    "genres": "Drama, Mystery, Romance",
+    "score": 8.05,
+    "year": 2011
+  },
+  {
+    "title": "Hanada Shounen-shi",
+    "author": "Madhouse",
+    "genres": "Comedy, Drama, Slice of Life, Supernatural",
+    "score": 8.02,
+    "year": 2002
+  },
+  {
+    "title": "Glass Mask",
+    "author": "Tokyo Movie Shinsha",
+    "genres": "Drama, Romance",
+    "score": 8.05,
+    "year": 2005
+  },
+  {
+    "title": "Durarara!! x2 Ketsu",
+    "author": "Shuka",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 8.05,
+    "year": 2016
+  },
+  {
+    "title": "Dorohedoro",
+    "author": "MAPPA",
+    "genres": "Action, Comedy, Fantasy, Horror",
+    "score": 8.06,
+    "year": 2020
+  },
+  {
+    "title": "Darker than Black",
+    "author": "Bones",
+    "genres": "Action, Mystery, Sci-Fi",
+    "score": 8.05,
+    "year": 2007
+  },
+  {
+    "title": "The Quintessential Quintuplets 2",
+    "author": "Bibury Animation Studios",
+    "genres": "Comedy, Romance",
+    "score": 8.05,
+    "year": 2021
+  },
+  {
+    "title": "World Trigger 2nd Season",
+    "author": "Toei Animation",
+    "genres": "Action, Sci-Fi, Supernatural",
+    "score": 8.07,
+    "year": 2021
+  },
+  {
+    "title": "KenIchi: The Mightiest Disciple",
+    "author": "TMS Entertainment",
+    "genres": "Action, Comedy",
+    "score": 8.05,
+    "year": 2006
+  },
+  {
+    "title": "Eureka Seven",
+    "author": "Bones",
+    "genres": "Action, Adventure, Drama, Romance, Sci-Fi",
+    "score": 8.05,
+    "year": 2005
+  },
+  {
+    "title": "Mobile Suit Gundam: Iron-Blooded Orphans",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 8.04,
+    "year": 2015
+  },
+  {
+    "title": "Welcome to Demon School! Iruma-kun Season 2",
+    "author": "Bandai Namco Pictures",
+    "genres": "Comedy, Fantasy",
+    "score": 8.04,
+    "year": 2021
+  },
+  {
+    "title": "City Hunter",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Mystery",
+    "score": 7.91,
+    "year": 1987
+  },
+  {
+    "title": "Yuru Yuri San☆Hai!",
+    "author": "TYO Animations",
+    "genres": "Comedy, Girls Love",
+    "score": 7.91,
+    "year": 2015
+  },
+  {
+    "title": "Yakitate!! Japan",
+    "author": "Sunrise",
+    "genres": "Comedy, Gourmet",
+    "score": 7.91,
+    "year": 2004
+  },
+  {
+    "title": "Overlord III",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.92,
+    "year": 2018
+  },
+  {
+    "title": "You and Me 2",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Romance",
+    "score": 7.92,
+    "year": 2012
+  },
+  {
+    "title": "Tokyo Revengers",
+    "author": "LIDENFILMS",
+    "genres": "Action, Drama, Supernatural",
+    "score": 8.02,
+    "year": 2021
+  },
+  {
+    "title": "Phantom: Requiem for the Phantom",
+    "author": "Bee Train",
+    "genres": "Action, Drama, Suspense",
+    "score": 7.93,
+    "year": 2009
+  },
+  {
+    "title": "Kaleido Star",
+    "author": "Gonzo",
+    "genres": "Comedy, Drama, Fantasy",
+    "score": 7.93,
+    "year": 2003
+  },
+  {
+    "title": "Nura: Rise of the Yokai Clan - Demon Capital",
+    "author": "Studio Deen",
+    "genres": "Action, Supernatural",
+    "score": 7.94,
+    "year": 2011
+  },
+  {
+    "title": "Penguindrum",
+    "author": "Brain's Base",
+    "genres": "Avant Garde, Drama, Mystery, Supernatural, Suspense",
+    "score": 7.94,
+    "year": 2011
+  },
+  {
+    "title": "Miss Kobayashi's Dragon Maid",
+    "author": "Kyoto Animation",
+    "genres": "Fantasy, Slice of Life",
+    "score": 7.94,
+    "year": 2017
+  },
+  {
+    "title": "Mobile Suit Gundam: The Witch from Mercury Season 2",
+    "author": "Sunrise",
+    "genres": "Action, Sci-Fi",
+    "score": 7.94,
+    "year": 2023
+  },
+  {
+    "title": "Searching for the Full Moon",
+    "author": "Studio Deen",
+    "genres": "Comedy, Drama, Romance, Supernatural",
+    "score": 7.94,
+    "year": 2002
+  },
+  {
+    "title": "Fate/Grand Order: Absolute Demonic Front - Babylonia",
+    "author": "CloverWorks",
+    "genres": "Action, Fantasy, Supernatural",
+    "score": 7.94,
+    "year": 2019
+  },
+  {
+    "title": "Bleach",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.94,
+    "year": 2004
+  },
+  {
+    "title": "Treasure Island",
+    "author": "Tokyo Movie Shinsha",
+    "genres": "Adventure, Drama, Mystery",
+    "score": 7.94,
+    "year": 1978
+  },
+  {
+    "title": "Food Wars! The Third Plate: Totsuki Train Arc",
+    "author": "J.C.Staff",
+    "genres": "Ecchi, Gourmet",
+    "score": 7.95,
+    "year": 2018
+  },
+  {
+    "title": "Noragami",
+    "author": "Bones",
+    "genres": "Action, Fantasy",
+    "score": 7.95,
+    "year": 2014
+  },
+  {
+    "title": "Kobato.",
+    "author": "Madhouse",
+    "genres": "Comedy, Drama, Fantasy, Romance",
+    "score": 7.95,
+    "year": 2009
+  },
+  {
+    "title": "Kanon",
+    "author": "Kyoto Animation",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 7.95,
+    "year": 2006
+  },
+  {
+    "title": "Sailor Moon Sailor Stars",
+    "author": "Toei Animation",
+    "genres": "Adventure, Comedy, Drama, Fantasy, Romance",
+    "score": 7.95,
+    "year": 1996
+  },
+  {
+    "title": "Fist of the North Star",
+    "author": "Toei Animation",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.96,
+    "year": 1984
+  },
+  {
+    "title": "Heartcatch Precure!",
+    "author": "Toei Animation",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 7.96,
+    "year": 2010
+  },
+  {
+    "title": "Saga of Tanya the Evil",
+    "author": "Nut",
+    "genres": "Action, Fantasy",
+    "score": 7.96,
+    "year": 2017
+  },
+  {
+    "title": "Wagnaria!!3",
+    "author": "A-1 Pictures",
+    "genres": "Comedy, Romance",
+    "score": 7.96,
+    "year": 2015
+  },
+  {
+    "title": "The Rising of the Shield Hero",
+    "author": "Kinema Citrus",
+    "genres": "Action, Adventure, Drama, Fantasy",
+    "score": 7.96,
+    "year": 2019
+  },
+  {
+    "title": "A Lull in the Sea",
+    "author": "P.A. Works",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.96,
+    "year": 2013
+  },
+  {
+    "title": "Magical Girl Lyrical Nanoha A's",
+    "author": "Seven Arcs",
+    "genres": "Action, Comedy, Drama, Fantasy",
+    "score": 7.96,
+    "year": 2005
+  },
+  {
+    "title": "ReLIFE",
+    "author": "TMS Entertainment",
+    "genres": "Drama, Romance",
+    "score": 7.97,
+    "year": 2016
+  },
+  {
+    "title": "Sleepy Princess in the Demon Castle",
+    "author": "Doga Kobo",
+    "genres": "Comedy, Fantasy",
+    "score": 7.97,
+    "year": 2020
+  },
+  {
+    "title": "Haibane Renmei",
+    "author": "Radix",
+    "genres": "Drama, Fantasy, Mystery, Suspense",
+    "score": 7.97,
+    "year": 2002
+  },
+  {
+    "title": "Durarara!! x2 Ten",
+    "author": "Shuka",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 7.97,
+    "year": 2015
+  },
+  {
+    "title": "Dragon Ball",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.97,
+    "year": 1986
+  },
+  {
+    "title": "Snow White with the Red Hair 2",
+    "author": "Bones",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.97,
+    "year": 2016
+  },
+  {
+    "title": "Call of the Night",
+    "author": "LIDENFILMS",
+    "genres": "Romance, Supernatural",
+    "score": 7.97,
+    "year": 2022
+  },
+  {
+    "title": "xxxHOLiC",
+    "author": "Production I.G",
+    "genres": "Comedy, Drama, Mystery, Supernatural",
+    "score": 7.98,
+    "year": 2006
+  },
+  {
+    "title": "School Rumble: 2nd Semester",
+    "author": "Studio Comet",
+    "genres": "Comedy, Romance",
+    "score": 7.98,
+    "year": 2006
+  },
+  {
+    "title": "Sacrificial Princess and the King of Beasts",
+    "author": "J.C.Staff",
+    "genres": "Fantasy, Romance",
+    "score": 7.98,
+    "year": 2023
+  },
+  {
+    "title": "Durarara!! x2 Shou",
+    "author": "Shuka",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 7.98,
+    "year": 2015
+  },
+  {
+    "title": "Bungo Stray Dogs Wan!",
+    "author": "Bones",
+    "genres": "Comedy, Supernatural",
+    "score": 7.98,
+    "year": 2021
+  },
+  {
+    "title": "Bloom Into You",
+    "author": "TROYCA",
+    "genres": "Drama, Girls Love",
+    "score": 7.89,
+    "year": 2018
+  },
+  {
+    "title": "Ushio & Tora (2016)",
+    "author": "MAPPA",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 7.89,
+    "year": 2016
+  },
+  {
+    "title": "Undead Murder Farce",
+    "author": "Lapin Track",
+    "genres": "Fantasy, Mystery",
+    "score": 7.89,
+    "year": 2023
+  },
+  {
+    "title": "School Rumble",
+    "author": "Studio Comet",
+    "genres": "Comedy, Romance",
+    "score": 7.89,
+    "year": 2004
+  },
+  {
+    "title": "Macross Frontier",
+    "author": "Satelight",
+    "genres": "Action, Award Winning, Romance, Sci-Fi",
+    "score": 7.89,
+    "year": 2008
+  },
+  {
+    "title": "Macross",
+    "author": "Tatsunoko Production",
+    "genres": "Action, Romance, Sci-Fi",
+    "score": 7.89,
+    "year": 1982
+  },
+  {
+    "title": "Jormungand Season 2: Perfect Order",
+    "author": "White Fox",
+    "genres": "Action, Adventure",
+    "score": 7.89,
+    "year": 2012
+  },
+  {
+    "title": "Drifters",
+    "author": "Hoods Entertainment",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.89,
+    "year": 2016
+  },
+  {
+    "title": "Berserk: The Golden Age Arc - Memorial Edition",
+    "author": "Studio 4°C",
+    "genres": "Action, Adventure, Drama, Fantasy, Horror",
+    "score": 7.89,
+    "year": 2022
+  },
+  {
+    "title": "Sans Famille",
+    "author": "Nippon Animation",
+    "genres": "Adventure, Drama",
+    "score": 7.9,
+    "year": 1996
+  },
+  {
+    "title": "Ergo Proxy",
+    "author": "Manglobe",
+    "genres": "Mystery, Sci-Fi, Suspense",
+    "score": 7.9,
+    "year": 2006
+  },
+  {
+    "title": "Sailor Moon S",
+    "author": "Toei Animation",
+    "genres": "Fantasy, Romance",
+    "score": 7.9,
+    "year": 1994
+  },
+  {
+    "title": "Blast of Tempest",
+    "author": "Bones",
+    "genres": "Action, Drama, Fantasy, Mystery, Suspense",
+    "score": 7.9,
+    "year": 2012
+  },
+  {
+    "title": "Yuri!!! On ICE",
+    "author": "MAPPA",
+    "genres": "Award Winning, Sports",
+    "score": 7.9,
+    "year": 2016
+  },
+  {
+    "title": "The Case Study of Vanitas",
+    "author": "Bones",
+    "genres": "Action, Fantasy, Mystery",
+    "score": 7.9,
+    "year": 2021
+  },
+  {
+    "title": "My Love Story!!",
+    "author": "Madhouse",
+    "genres": "Comedy, Romance",
+    "score": 7.9,
+    "year": 2015
+  },
+  {
+    "title": "Lupin the Third Part 4",
+    "author": "Telecom Animation Film",
+    "genres": "Action, Adventure, Comedy, Mystery",
+    "score": 7.9,
+    "year": 2015
+  },
+  {
+    "title": "Plastic Memories",
+    "author": "Doga Kobo",
+    "genres": "Drama, Romance, Sci-Fi",
+    "score": 7.91,
+    "year": 2015
+  },
+  {
+    "title": "Overlord",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.91,
+    "year": 2015
+  },
+  {
+    "title": "Mashle: Magic and Muscles - The Divine Visionary Candidate Exam Arc",
+    "author": "A-1 Pictures",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 7.91,
+    "year": 2024
+  },
+  {
+    "title": "Log Horizon",
+    "author": "Satelight",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.91,
+    "year": 2013
+  },
+  {
+    "title": "Welcome to Irabu's Office",
+    "author": "Toei Animation",
+    "genres": "Avant Garde, Drama",
+    "score": 7.91,
+    "year": 2009
+  },
+  {
+    "title": "Mobile Suit Zeta Gundam",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Romance, Sci-Fi",
+    "score": 7.91,
+    "year": 1985
+  },
+  {
+    "title": "Galaxy Warring State Chronicle Rai",
+    "author": "E&G Films",
+    "genres": "Adventure, Romance, Sci-Fi",
+    "score": 7.91,
+    "year": 1994
+  },
+  {
+    "title": "Carole & Tuesday",
+    "author": "Bones",
+    "genres": "Drama, Sci-Fi",
+    "score": 7.86,
+    "year": 2019
+  },
+  {
+    "title": "TONIKAWA: Over The Moon For You",
+    "author": "Seven Arcs",
+    "genres": "Comedy, Romance",
+    "score": 7.87,
+    "year": 2020
+  },
+  {
+    "title": "Terra e... (TV)",
+    "author": "Tokyo Kids",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.87,
+    "year": 2007
+  },
+  {
+    "title": "The Irresponsible Captain Tylor",
+    "author": "Tatsunoko Production",
+    "genres": "Comedy, Sci-Fi",
+    "score": 7.87,
+    "year": 1993
+  },
+  {
+    "title": "The Demon Girl Next Door 2",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Fantasy",
+    "score": 7.87,
+    "year": 2022
+  },
+  {
+    "title": "The World God Only Knows II",
+    "author": "Manglobe",
+    "genres": "Comedy, Romance, Supernatural",
+    "score": 7.87,
+    "year": 2011
+  },
+  {
+    "title": "The Story of Saiunkoku",
+    "author": "Madhouse",
+    "genres": "Adventure, Fantasy, Romance",
+    "score": 7.88,
+    "year": 2006
+  },
+  {
+    "title": "Megalobox",
+    "author": "TMS Entertainment",
+    "genres": "Sci-Fi, Sports",
+    "score": 7.88,
+    "year": 2018
+  },
+  {
+    "title": "The Ancient Magus' Bride Season 2 Part 2",
+    "author": "Studio Kafka",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.88,
+    "year": 2023
+  },
+  {
+    "title": "Mobile Suit Gundam: The Witch from Mercury",
+    "author": "Sunrise",
+    "genres": "Action, Sci-Fi",
+    "score": 7.88,
+    "year": 2022
+  },
+  {
+    "title": "JoJo's Bizarre Adventure (2012)",
+    "author": "David Production",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 7.88,
+    "year": 2012
+  },
+  {
+    "title": "Hell Girl: Two Mirrors",
+    "author": "Studio Deen",
+    "genres": "Horror, Mystery, Supernatural",
+    "score": 7.88,
+    "year": 2006
+  },
+  {
+    "title": "Hozuki's Coolheadedness 2",
+    "author": "Studio Deen",
+    "genres": "Comedy, Fantasy",
+    "score": 7.88,
+    "year": 2017
+  },
+  {
+    "title": "Higurashi: When They Cry",
+    "author": "Studio Deen",
+    "genres": "Horror, Mystery, Supernatural, Suspense",
+    "score": 7.88,
+    "year": 2006
+  },
+  {
+    "title": "Golden Kamuy",
+    "author": "Geno Studio",
+    "genres": "Action, Adventure",
+    "score": 7.88,
+    "year": 2018
+  },
+  {
+    "title": "ef - a tale of memories.",
+    "author": "Shaft",
+    "genres": "Drama, Mystery, Romance",
+    "score": 7.88,
+    "year": 2007
+  },
+  {
+    "title": "Space Dandy",
+    "author": "Bones",
+    "genres": "Comedy, Sci-Fi",
+    "score": 7.88,
+    "year": 2014
+  },
+  {
+    "title": "My Happy Marriage",
+    "author": "Kinema Citrus",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.77,
+    "year": 2023
+  },
+  {
+    "title": "Last Exile",
+    "author": "Gonzo",
+    "genres": "Action, Adventure, Sci-Fi",
+    "score": 7.79,
+    "year": 2003
+  },
+  {
+    "title": "Shin Chan",
+    "author": "Shin-Ei Animation",
+    "genres": "Comedy, Ecchi",
+    "score": 7.79,
+    "year": 1992
+  },
+  {
+    "title": "Tokyo Ghoul",
+    "author": "Pierrot",
+    "genres": "Action, Fantasy, Horror, Suspense",
+    "score": 7.79,
+    "year": 2014
+  },
+  {
+    "title": "Taisho Otome Fairy Tale",
+    "author": "SynergySP",
+    "genres": "Comedy, Drama, Romance",
+    "score": 7.79,
+    "year": 2021
+  },
+  {
+    "title": "Sonny Boy",
+    "author": "Madhouse",
+    "genres": "Award Winning, Mystery",
+    "score": 7.79,
+    "year": 2021
+  },
+  {
+    "title": "Wolf's Rain",
+    "author": "Bones",
+    "genres": "Action, Adventure, Drama, Fantasy, Mystery, Sci-Fi",
+    "score": 7.8,
+    "year": 2003
+  },
+  {
+    "title": "Tomo-chan Is a Girl!",
+    "author": "Lay-duce",
+    "genres": "Comedy, Romance",
+    "score": 7.8,
+    "year": 2023
+  },
+  {
+    "title": "Shadows House",
+    "author": "CloverWorks",
+    "genres": "Fantasy, Mystery",
+    "score": 7.8,
+    "year": 2021
+  },
+  {
+    "title": "Magical Circle",
+    "author": "Production I.G",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.8,
+    "year": 2017
+  },
+  {
+    "title": "Jormungand",
+    "author": "White Fox",
+    "genres": "Action, Adventure",
+    "score": 7.8,
+    "year": 2012
+  },
+  {
+    "title": "Uncle from Another World",
+    "author": "AtelierPontdarc",
+    "genres": "Comedy, Fantasy",
+    "score": 7.8,
+    "year": 2022
+  },
+  {
+    "title": "Soaring Sky! Pretty Cure",
+    "author": "Toei Animation",
+    "genres": "Action, Fantasy",
+    "score": 7.8,
+    "year": 2023
+  },
+  {
+    "title": "Galaxy Express 999",
+    "author": "Toei Animation",
+    "genres": "Adventure, Drama, Sci-Fi",
+    "score": 7.8,
+    "year": 1978
+  },
+  {
+    "title": "City Hunter 3",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Mystery",
+    "score": 7.8,
+    "year": 1989
+  },
+  {
+    "title": "Fire Force Season 2",
+    "author": "David Production",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 7.81,
+    "year": 2020
+  },
+  {
+    "title": "Emma: A Victorian Romance Season Two",
+    "author": "Ajia-do",
+    "genres": "Drama, Romance",
+    "score": 7.81,
+    "year": 2007
+  },
+  {
+    "title": "Bungo Stray Dogs",
+    "author": "Bones",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 7.81,
+    "year": 2016
+  },
+  {
+    "title": "Baby and Me",
+    "author": "Pierrot",
+    "genres": "Comedy, Drama",
+    "score": 7.81,
+    "year": 1996
+  },
+  {
+    "title": "Undead Unluck",
+    "author": "David Production",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 7.81,
+    "year": 2023
+  },
+  {
+    "title": "Slayers Try",
+    "author": "E&G Films",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.81,
+    "year": 1997
+  },
+  {
+    "title": "Welcome to Demon School! Iruma-kun Season 3",
+    "author": "Bandai Namco Pictures",
+    "genres": "Comedy, Fantasy",
+    "score": 7.81,
+    "year": 2022
+  },
+  {
+    "title": "Tsukimichi: Moonlit Fantasy Season 2",
+    "author": "J.C.Staff",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.77,
+    "year": 2024
+  },
+  {
+    "title": "Princess Connect! Re:Dive Season 2",
+    "author": "CygamesPictures",
+    "genres": "Adventure, Comedy, Fantasy, Gourmet",
+    "score": 7.77,
+    "year": 2022
+  },
+  {
+    "title": "Migi & Dali",
+    "author": "Geek Toys",
+    "genres": "Comedy, Mystery, Suspense",
+    "score": 7.77,
+    "year": 2023
+  },
+  {
+    "title": "Lupin the Third: The Woman Called Fujiko Mine",
+    "author": "TMS Entertainment",
+    "genres": "Action, Adventure, Award Winning, Comedy, Ecchi",
+    "score": 7.77,
+    "year": 2012
+  },
+  {
+    "title": "Lupin III: Part II",
+    "author": "Tokyo Movie Shinsha",
+    "genres": "Action, Adventure, Comedy, Mystery",
+    "score": 7.77,
+    "year": 1977
+  },
+  {
+    "title": "Mobile Suit Gundam",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.77,
+    "year": 1979
+  },
+  {
+    "title": "Hozuki's Coolheadedness",
+    "author": "Wit Studio",
+    "genres": "Comedy, Fantasy",
+    "score": 7.77,
+    "year": 2014
+  },
+  {
+    "title": "Date A Live IV",
+    "author": "Geek Toys",
+    "genres": "Action, Fantasy, Romance, Sci-Fi",
+    "score": 7.77,
+    "year": 2022
+  },
+  {
+    "title": "Legend of the Galactic Heroes: Die Neue These",
+    "author": "Production I.G",
+    "genres": "Drama, Sci-Fi",
+    "score": 7.78,
+    "year": 2018
+  },
+  {
+    "title": "Digimon: Digital Monsters",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.78,
+    "year": 1999
+  },
+  {
+    "title": "Beastars 2nd Season",
+    "author": "Orange",
+    "genres": "Drama, Suspense",
+    "score": 7.78,
+    "year": 2021
+  },
+  {
+    "title": "∀ Gundam",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Award Winning, Drama, Romance, Sci-Fi",
+    "score": 7.78,
+    "year": 1999
+  },
+  {
+    "title": "Blood Blockade Battlefront & Beyond",
+    "author": "Bones",
+    "genres": "Action, Fantasy",
+    "score": 7.78,
+    "year": 2017
+  },
+  {
+    "title": "Banner of the Stars II",
+    "author": "Sunrise",
+    "genres": "Action, Romance, Sci-Fi",
+    "score": 7.79,
+    "year": 2001
+  },
+  {
+    "title": "Little Witch Academia",
+    "author": "Trigger",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.81,
+    "year": 2017
+  },
+  {
+    "title": "Haré+Guu",
+    "author": "Shin-Ei Animation",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.81,
+    "year": 2001
+  },
+  {
+    "title": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+    "author": "Bibury Animation Studios",
+    "genres": "Comedy, Romance",
+    "score": 7.82,
+    "year": 2023
+  },
+  {
+    "title": "Igano Kabamaru",
+    "author": "Group TAC",
+    "genres": "Action, Adventure, Comedy, Romance",
+    "score": 7.82,
+    "year": 1983
+  },
+  {
+    "title": "Gungrave",
+    "author": "Madhouse",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.82,
+    "year": 2003
+  },
+  {
+    "title": "Monthly Girls' Nozaki-kun",
+    "author": "Doga Kobo",
+    "genres": "Comedy, Romance",
+    "score": 7.82,
+    "year": 2014
+  },
+  {
+    "title": "Beastars",
+    "author": "Orange",
+    "genres": "Drama, Suspense",
+    "score": 7.82,
+    "year": 2019
+  },
+  {
+    "title": "YuruYuri: Happy Go Lily ♪♪",
+    "author": "Doga Kobo",
+    "genres": "Comedy, Girls Love",
+    "score": 7.82,
+    "year": 2012
+  },
+  {
+    "title": "Dark Gathering",
+    "author": "OLM",
+    "genres": "Horror, Supernatural",
+    "score": 7.84,
+    "year": 2023
+  },
+  {
+    "title": "King of Braves GaoGaiGar",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Sci-Fi",
+    "score": 7.84,
+    "year": 1997
+  },
+  {
+    "title": "Dusk Maiden of Amnesia",
+    "author": "SILVER LINK.",
+    "genres": "Horror, Mystery, Romance, Supernatural",
+    "score": 7.82,
+    "year": 2012
+  },
+  {
+    "title": "Somali and the Forest Spirit",
+    "author": "Satelight",
+    "genres": "Adventure, Drama, Fantasy",
+    "score": 7.82,
+    "year": 2020
+  },
+  {
+    "title": "The Eccentric Family",
+    "author": "P.A. Works",
+    "genres": "Award Winning, Comedy, Drama, Fantasy",
+    "score": 7.83,
+    "year": 2013
+  },
+  {
+    "title": "The Melancholy of Haruhi Suzumiya",
+    "author": "Kyoto Animation",
+    "genres": "Award Winning, Comedy, Mystery, Sci-Fi",
+    "score": 7.83,
+    "year": 2006
+  },
+  {
+    "title": "Ojamajo Doremi Dokkaan!",
+    "author": "Toei Animation",
+    "genres": "Comedy, Fantasy",
+    "score": 7.83,
+    "year": 2002
+  },
+  {
+    "title": "Michiko & Hatchin",
+    "author": "Manglobe",
+    "genres": "Action, Adventure",
+    "score": 7.83,
+    "year": 2008
+  },
+  {
+    "title": "ID: INVADED",
+    "author": "NAZ",
+    "genres": "Mystery, Sci-Fi, Suspense",
+    "score": 7.83,
+    "year": 2020
+  },
+  {
+    "title": "Doraemon",
+    "author": "Shin-Ei Animation",
+    "genres": "Adventure, Comedy, Fantasy, Sci-Fi",
+    "score": 7.83,
+    "year": 1979
+  },
+  {
+    "title": "91 Days",
+    "author": "Shuka",
+    "genres": "Action, Drama, Suspense",
+    "score": 7.83,
+    "year": 2016
+  },
+  {
+    "title": "Trigun Stampede",
+    "author": "Orange",
+    "genres": "Action, Adventure, Sci-Fi",
+    "score": 7.84,
+    "year": 2023
+  },
+  {
+    "title": "Soul Eater",
+    "author": "Bones",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 7.84,
+    "year": 2008
+  },
+  {
+    "title": "Outlaw Star",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Comedy, Sci-Fi",
+    "score": 7.84,
+    "year": 1998
+  },
+  {
+    "title": "Magi: Adventure of Sinbad",
+    "author": "Lay-duce",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.84,
+    "year": 2016
+  },
+  {
+    "title": "Dear Brother",
+    "author": "Tezuka Productions",
+    "genres": "Drama, Girls Love",
+    "score": 7.85,
+    "year": 1991
+  },
+  {
+    "title": "Beelzebub",
+    "author": "Pierrot Plus",
+    "genres": "Action, Comedy, Supernatural",
+    "score": 7.85,
+    "year": 2011
+  },
+  {
+    "title": "Zom 100: Bucket List of the Dead",
+    "author": "BUG FILMS",
+    "genres": "Action, Comedy, Horror, Supernatural, Suspense",
+    "score": 7.85,
+    "year": 2023
+  },
+  {
+    "title": "Tokyo Revengers: Tenjiku-hen",
+    "author": "LIDENFILMS",
+    "genres": "Action, Drama, Supernatural",
+    "score": 7.85,
+    "year": 2023
+  },
+  {
+    "title": "Tiger & Bunny",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Mystery, Sci-Fi",
+    "score": 7.85,
+    "year": 2011
+  },
+  {
+    "title": "Classroom of the Elite",
+    "author": "Lerche",
+    "genres": "Drama, Suspense",
+    "score": 7.86,
+    "year": 2017
+  },
+  {
+    "title": "Paradise Kiss",
+    "author": "Madhouse",
+    "genres": "Drama, Romance",
+    "score": 7.86,
+    "year": 2005
+  },
+  {
+    "title": "Magic Kaito 1412",
+    "author": "A-1 Pictures",
+    "genres": "Adventure, Comedy, Romance",
+    "score": 7.86,
+    "year": 2014
+  },
+  {
+    "title": "InuYasha",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Fantasy, Romance",
+    "score": 7.86,
+    "year": 2000
+  },
+  {
+    "title": "Nobody's Boy Remi",
+    "author": "Madhouse",
+    "genres": "Adventure, Drama",
+    "score": 7.86,
+    "year": 1977
+  },
+  {
+    "title": "Hozuki's Coolheadedness 2: Part 2",
+    "author": "Studio Deen",
+    "genres": "Comedy, Fantasy",
+    "score": 7.86,
+    "year": 2018
+  },
+  {
+    "title": "Go! Princess Pretty Cure",
+    "author": "Toei Animation",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 7.86,
+    "year": 2015
+  },
+  {
+    "title": "Fire Force",
+    "author": "David Production",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 7.71,
+    "year": 2019
+  },
+  {
+    "title": "Arakawa Under the Bridge x Bridge",
+    "author": "Shaft",
+    "genres": "Comedy, Romance",
+    "score": 7.71,
+    "year": 2010
+  },
+  {
+    "title": "Humanity Has Declined",
+    "author": "AIC ASTA",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.72,
+    "year": 2012
+  },
+  {
+    "title": "GATE Part 2",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.72,
+    "year": 2016
+  },
+  {
+    "title": "Yuki Yuna is a Hero: The Washio Sumi Chapter",
+    "author": "Studio Gokumi",
+    "genres": "Drama, Fantasy",
+    "score": 7.72,
+    "year": 2017
+  },
+  {
+    "title": "Crayon Kingdom of Dreams",
+    "author": "Toei Animation",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.72,
+    "year": 1997
+  },
+  {
+    "title": "The Law of Ueki",
+    "author": "Studio Deen",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 7.72,
+    "year": 2005
+  },
+  {
+    "title": "Tegami Bachi: Letter Bee Reverse",
+    "author": "Pierrot Plus",
+    "genres": "Adventure, Fantasy",
+    "score": 7.72,
+    "year": 2010
+  },
+  {
+    "title": "Knights of Sidonia: Battle for Planet Nine",
+    "author": "Polygon Pictures",
+    "genres": "Action, Sci-Fi",
+    "score": 7.72,
+    "year": 2015
+  },
+  {
+    "title": "Shiki",
+    "author": "Daume",
+    "genres": "Horror, Mystery, Supernatural, Suspense",
+    "score": 7.72,
+    "year": 2010
+  },
+  {
+    "title": "Gushing over Magical Girls",
+    "author": "Asahi Production",
+    "genres": "Action, Comedy, Ecchi, Fantasy, Girls Love",
+    "score": 7.72,
+    "year": 2024
+  },
+  {
+    "title": "Beyond the Boundary",
+    "author": "Kyoto Animation",
+    "genres": "Action, Fantasy",
+    "score": 7.72,
+    "year": 2013
+  },
+  {
+    "title": "Panty & Stocking with Garterbelt",
+    "author": "Gainax",
+    "genres": "Action, Comedy, Ecchi, Supernatural",
+    "score": 7.73,
+    "year": 2010
+  },
+  {
+    "title": "Kyou kara Maou! 3rd Series",
+    "author": "Studio Deen",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.73,
+    "year": 2008
+  },
+  {
+    "title": "City Hunter '91",
+    "author": "Sunrise",
+    "genres": "Action, Comedy, Mystery",
+    "score": 7.75,
+    "year": 1991
+  },
+  {
+    "title": "Urusei Yatsura (2022) 2nd Season",
+    "author": "David Production",
+    "genres": "Comedy, Romance, Sci-Fi",
+    "score": 7.75,
+    "year": 2024
+  },
+  {
+    "title": "Poco's Udon World",
+    "author": "LIDENFILMS",
+    "genres": "Slice of Life, Supernatural",
+    "score": 7.75,
+    "year": 2016
+  },
+  {
+    "title": "The Mysterious Cities of Gold",
+    "author": "Pierrot",
+    "genres": "Adventure, Sci-Fi",
+    "score": 7.75,
+    "year": 1982
+  },
+  {
+    "title": "Shaman King",
+    "author": "Xebec",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 7.75,
+    "year": 2001
+  },
+  {
+    "title": "Saint Seiya: Knights of the Zodiac",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Fantasy, Sci-Fi",
+    "score": 7.75,
+    "year": 1986
+  },
+  {
+    "title": "Pokémon the Series: XYZ",
+    "author": "OLM",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.75,
+    "year": 2015
+  },
+  {
+    "title": "Maria Watches Over Us Season 4",
+    "author": "Studio Deen",
+    "genres": "Drama, Girls Love",
+    "score": 7.75,
+    "year": 2009
+  },
+  {
+    "title": "The Ancient Magus' Bride Season 2",
+    "author": "Studio Kafka",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.75,
+    "year": 2023
+  },
+  {
+    "title": "The Irregular at Magic High School Season 3",
+    "author": "8bit",
+    "genres": "Action, Fantasy, Romance, Sci-Fi",
+    "score": 7.75,
+    "year": 2024
+  },
+  {
+    "title": "Saekano: How to Raise a Boring Girlfriend .flat",
+    "author": "A-1 Pictures",
+    "genres": "Comedy, Ecchi, Romance",
+    "score": 7.76,
+    "year": 2017
+  },
+  {
+    "title": "Ranma ½",
+    "author": "Studio Deen",
+    "genres": "Action, Comedy, Ecchi, Fantasy",
+    "score": 7.76,
+    "year": 1989
+  },
+  {
+    "title": "Overlord II",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.76,
+    "year": 2018
+  },
+  {
+    "title": "Love Live! School Idol Project 2",
+    "author": "Sunrise",
+    "genres": "Award Winning, Slice of Life",
+    "score": 7.76,
+    "year": 2014
+  },
+  {
+    "title": "Pretty Guardian Sailor Moon Crystal Season III",
+    "author": "Toei Animation",
+    "genres": "Fantasy, Romance",
+    "score": 7.76,
+    "year": 2016
+  },
+  {
+    "title": "Snow White with the Red Hair",
+    "author": "Bones",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.76,
+    "year": 2015
+  },
+  {
+    "title": "Texhnolyze",
+    "author": "Madhouse",
+    "genres": "Action, Drama, Sci-Fi, Suspense",
+    "score": 7.76,
+    "year": 2003
+  },
+  {
+    "title": "The Devil is a Part-Timer!",
+    "author": "White Fox",
+    "genres": "Comedy, Fantasy",
+    "score": 7.73,
+    "year": 2013
+  },
+  {
+    "title": "Dragon Quest: The Adventure of Dai",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.73,
+    "year": 2020
+  },
+  {
+    "title": "Sailor Moon R",
+    "author": "Toei Animation",
+    "genres": "Fantasy, Romance",
+    "score": 7.73,
+    "year": 1993
+  },
+  {
+    "title": "Detective School Q",
+    "author": "Pierrot",
+    "genres": "Comedy, Drama, Mystery",
+    "score": 7.73,
+    "year": 2003
+  },
+  {
+    "title": "Slayers",
+    "author": "E&G Films",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.73,
+    "year": 1995
+  },
+  {
+    "title": "Brave Bang Bravern!",
+    "author": "CygamesPictures",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 7.74,
+    "year": 2024
+  },
+  {
+    "title": "Urusei Yatsura",
+    "author": "Pierrot",
+    "genres": "Comedy, Romance, Sci-Fi",
+    "score": 7.74,
+    "year": 1981
+  },
+  {
+    "title": "Food Wars! The Fourth Plate",
+    "author": "J.C.Staff",
+    "genres": "Ecchi, Gourmet",
+    "score": 7.74,
+    "year": 2019
+  },
+  {
+    "title": "Mujin Wakusei Survive",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy, Sci-Fi, Slice of Life",
+    "score": 7.74,
+    "year": 2003
+  },
+  {
+    "title": "Welcome to Demon School! Iruma-kun",
+    "author": "Bandai Namco Pictures",
+    "genres": "Comedy, Fantasy",
+    "score": 7.74,
+    "year": 2019
+  },
+  {
+    "title": "Kokoro Connect",
+    "author": "SILVER LINK.",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 7.74,
+    "year": 2012
+  },
+  {
+    "title": "Mobile Suit Gundam SEED",
+    "author": "Sunrise",
+    "genres": "Action, Award Winning, Drama, Romance, Sci-Fi",
+    "score": 7.74,
+    "year": 2002
+  },
+  {
+    "title": "Gundam Build Fighters",
+    "author": "Sunrise",
+    "genres": "Action, Sci-Fi",
+    "score": 7.74,
+    "year": 2013
+  },
+  {
+    "title": "Golden Time",
+    "author": "J.C.Staff",
+    "genres": "Drama, Romance",
+    "score": 7.74,
+    "year": 2013
+  },
+  {
+    "title": "Ghost Stories",
+    "author": "Pierrot",
+    "genres": "Horror, Mystery, Supernatural",
+    "score": 7.74,
+    "year": 2000
+  },
+  {
+    "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV",
+    "author": "J.C.Staff",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.74,
+    "year": 2022
+  },
+  {
+    "title": "Dragon Ball Z Kai",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.74,
+    "year": 2009
+  },
+  {
+    "title": "Claymore",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.74,
+    "year": 2007
+  },
+  {
+    "title": "Sailor Moon",
+    "author": "Toei Animation",
+    "genres": "Fantasy, Romance",
+    "score": 7.74,
+    "year": 1992
+  },
+  {
+    "title": "Eden of The East",
+    "author": "Production I.G",
+    "genres": "Award Winning, Mystery, Romance, Sci-Fi, Suspense",
+    "score": 7.75,
+    "year": 2009
+  },
+  {
+    "title": "The Eden of Grisaia",
+    "author": "8bit",
+    "genres": "Drama, Romance, Suspense",
+    "score": 7.75,
+    "year": 2015
+  },
+  {
+    "title": "Ghost Hunt",
+    "author": "J.C.Staff",
+    "genres": "Horror, Mystery, Supernatural",
+    "score": 7.75,
+    "year": 2006
+  },
+  {
+    "title": "Dragon Ball Z Kai: The Final Chapters",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.69,
+    "year": 2014
+  },
+  {
+    "title": "Paranoia Agent",
+    "author": "Madhouse",
+    "genres": "Avant Garde, Drama, Mystery, Supernatural, Suspense",
+    "score": 7.67,
+    "year": 2004
+  },
+  {
+    "title": "Chi's Sweet Home",
+    "author": "Madhouse",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.67,
+    "year": 2008
+  },
+  {
+    "title": "Good Luck Girl!",
+    "author": "Sunrise",
+    "genres": "Comedy, Supernatural",
+    "score": 7.67,
+    "year": 2012
+  },
+  {
+    "title": "Baka & Test – Summon the Beasts 2",
+    "author": "SILVER LINK.",
+    "genres": "Comedy, Romance",
+    "score": 7.67,
+    "year": 2011
+  },
+  {
+    "title": "Campfire Cooking in Another World with My Absurd Skill",
+    "author": "MAPPA",
+    "genres": "Adventure, Comedy, Fantasy, Gourmet",
+    "score": 7.67,
+    "year": 2023
+  },
+  {
+    "title": "WorldEnd: What do you do at the end of the world? Are you busy? Will you save us?",
+    "author": "Satelight",
+    "genres": "Drama, Fantasy, Romance, Sci-Fi",
+    "score": 7.67,
+    "year": 2017
+  },
+  {
+    "title": "Tokyo Revengers: Christmas Showdown",
+    "author": "LIDENFILMS",
+    "genres": "Action, Drama, Supernatural",
+    "score": 7.67,
+    "year": 2023
+  },
+  {
+    "title": "Space Adventure Cobra",
+    "author": "Tokyo Movie Shinsha",
+    "genres": "Action, Adventure, Sci-Fi",
+    "score": 7.68,
+    "year": 1982
+  },
+  {
+    "title": "Mazinger Edition Z: The Impact!",
+    "author": "Bee Media",
+    "genres": "Action, Drama",
+    "score": 7.68,
+    "year": 2009
+  },
+  {
+    "title": "Mobile Suit Gundam Wing",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.68,
+    "year": 1995
+  },
+  {
+    "title": "Princess Principal",
+    "author": "Actas",
+    "genres": "Action, Mystery",
+    "score": 7.68,
+    "year": 2017
+  },
+  {
+    "title": "GATE",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.68,
+    "year": 2015
+  },
+  {
+    "title": "Doraemon (2005)",
+    "author": "Shin-Ei Animation",
+    "genres": "Comedy, Sci-Fi",
+    "score": 7.68,
+    "year": 2005
+  },
+  {
+    "title": "Restaurant to Another World 2",
+    "author": "OLM",
+    "genres": "Fantasy, Gourmet, Slice of Life",
+    "score": 7.68,
+    "year": 2021
+  },
+  {
+    "title": "Daa! Daa! Daa!",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Sci-Fi",
+    "score": 7.68,
+    "year": 2000
+  },
+  {
+    "title": "Aria the Animation",
+    "author": "HAL Film Maker",
+    "genres": "Fantasy, Sci-Fi, Slice of Life",
+    "score": 7.68,
+    "year": 2005
+  },
+  {
+    "title": "Aoi Bungaku Series",
+    "author": "Madhouse",
+    "genres": "Drama, Suspense",
+    "score": 7.68,
+    "year": 2009
+  },
+  {
+    "title": "Wandering Son",
+    "author": "AIC Classic",
+    "genres": "Drama, Romance",
+    "score": 7.69,
+    "year": 2011
+  },
+  {
+    "title": "Hakumei and Mikochi",
+    "author": "Lerche",
+    "genres": "Fantasy, Slice of Life",
+    "score": 7.69,
+    "year": 2018
+  },
+  {
+    "title": "Hanasakeru Seishonen",
+    "author": "Pierrot",
+    "genres": "Drama, Romance",
+    "score": 7.69,
+    "year": 2009
+  },
+  {
+    "title": "Fruits Basket",
+    "author": "Studio Deen",
+    "genres": "Drama, Romance, Supernatural",
+    "score": 7.69,
+    "year": 2001
+  },
+  {
+    "title": "D.Gray-man HALLOW",
+    "author": "TMS Entertainment",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.69,
+    "year": 2016
+  },
+  {
+    "title": "My Daddy Long Legs",
+    "author": "Nippon Animation",
+    "genres": "Comedy, Romance",
+    "score": 7.69,
+    "year": 1990
+  },
+  {
+    "title": "Kyousougiga",
+    "author": "Toei Animation",
+    "genres": "Action, Fantasy",
+    "score": 7.7,
+    "year": 2013
+  },
+  {
+    "title": "Sgt. Frog",
+    "author": "Sunrise",
+    "genres": "Comedy, Sci-Fi",
+    "score": 7.7,
+    "year": 2004
+  },
+  {
+    "title": "Junjo Romantica 2",
+    "author": "Studio Deen",
+    "genres": "Boys Love, Comedy, Drama",
+    "score": 7.7,
+    "year": 2008
+  },
+  {
+    "title": "Love, Chunibyo & Other Delusions!",
+    "author": "Kyoto Animation",
+    "genres": "Comedy, Romance",
+    "score": 7.7,
+    "year": 2012
+  },
+  {
+    "title": "Chi's New Address",
+    "author": "Madhouse",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.7,
+    "year": 2009
+  },
+  {
+    "title": "Yuki Yuna is a Hero: The Hero Chapter",
+    "author": "Studio Gokumi",
+    "genres": "Drama, Fantasy",
+    "score": 7.7,
+    "year": 2017
+  },
+  {
+    "title": "Space Pirate Captain Harlock",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Drama, Sci-Fi",
+    "score": 7.7,
+    "year": 1978
+  },
+  {
+    "title": "Armored Trooper Votoms",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.7,
+    "year": 1983
+  },
+  {
+    "title": "Tsukimichi: Moonlit Fantasy",
+    "author": "C2C",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.71,
+    "year": 2021
+  },
+  {
+    "title": "Birdy the Mighty: Decode 02",
+    "author": "A-1 Pictures",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 7.71,
+    "year": 2009
+  },
+  {
+    "title": "Sailor Moon SuperS",
+    "author": "Toei Animation",
+    "genres": "Fantasy, Romance",
+    "score": 7.63,
+    "year": 1995
+  },
+  {
+    "title": "Sugar Apple Fairy Tale Part 2",
+    "author": "J.C.Staff",
+    "genres": "Adventure, Drama, Fantasy, Romance",
+    "score": 7.63,
+    "year": 2023
+  },
+  {
+    "title": "Knights of Sidonia",
+    "author": "Polygon Pictures",
+    "genres": "Action, Sci-Fi",
+    "score": 7.63,
+    "year": 2014
+  },
+  {
+    "title": "Sexy Commando Gaiden: Sugoi yo!! Masaru-san",
+    "author": "Magic Bus",
+    "genres": "Action, Comedy",
+    "score": 7.63,
+    "year": 1998
+  },
+  {
+    "title": "Crest of the Stars",
+    "author": "Sunrise",
+    "genres": "Action, Romance, Sci-Fi",
+    "score": 7.63,
+    "year": 1999
+  },
+  {
+    "title": "Maria Watches Over Us: Printemps",
+    "author": "Studio Deen",
+    "genres": "Drama, Girls Love",
+    "score": 7.63,
+    "year": 2004
+  },
+  {
+    "title": "Magical Girl Lyrical Nanoha StrikerS",
+    "author": "Seven Arcs",
+    "genres": "Action, Comedy, Drama, Fantasy",
+    "score": 7.63,
+    "year": 2007
+  },
+  {
+    "title": "Lupin III",
+    "author": "Tokyo Movie Shinsha",
+    "genres": "Action, Adventure, Comedy, Mystery",
+    "score": 7.63,
+    "year": 1971
+  },
+  {
+    "title": "Yotsuiro Biyori",
+    "author": "Zexcs",
+    "genres": "Gourmet, Slice of Life",
+    "score": 7.64,
+    "year": 2018
+  },
+  {
+    "title": "Poyopoyo",
+    "author": "Studio Deen",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.64,
+    "year": 2012
+  },
+  {
+    "title": "Alderamin on the Sky",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.64,
+    "year": 2016
+  },
+  {
+    "title": "The Seven Deadly Sins",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.64,
+    "year": 2014
+  },
+  {
+    "title": "Minami-ke",
+    "author": "Daume",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.64,
+    "year": 2007
+  },
+  {
+    "title": "The Demon Girl Next Door",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Fantasy",
+    "score": 7.64,
+    "year": 2019
+  },
+  {
+    "title": "Mobile Suit Gundam Unicorn RE:0096",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.64,
+    "year": 2016
+  },
+  {
+    "title": "Inuyashiki: Last Hero",
+    "author": "MAPPA",
+    "genres": "Action, Drama, Sci-Fi, Suspense",
+    "score": 7.64,
+    "year": 2017
+  },
+  {
+    "title": "Neighborhood Stories",
+    "author": "Toei Animation",
+    "genres": "Comedy, Drama, Romance",
+    "score": 7.64,
+    "year": 1995
+  },
+  {
+    "title": "Gakuen Alice",
+    "author": "Group TAC",
+    "genres": "Comedy, Fantasy",
+    "score": 7.64,
+    "year": 2004
+  },
+  {
+    "title": "Digimon Tamers",
+    "author": "Toei Animation",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.64,
+    "year": 2001
+  },
+  {
+    "title": "Encouragement of Climb: Next Summit",
+    "author": "8bit",
+    "genres": "Adventure, Slice of Life",
+    "score": 7.64,
+    "year": 2022
+  },
+  {
+    "title": "Star☆Twinkle Precure",
+    "author": "Toei Animation",
+    "genres": "Action, Fantasy",
+    "score": 7.64,
+    "year": 2019
+  },
+  {
+    "title": "tsuritama",
+    "author": "A-1 Pictures",
+    "genres": "Comedy, Sci-Fi",
+    "score": 7.65,
+    "year": 2012
+  },
+  {
+    "title": "Pandora Hearts",
+    "author": "Xebec",
+    "genres": "Adventure, Fantasy, Mystery",
+    "score": 7.65,
+    "year": 2009
+  },
+  {
+    "title": "Minami-ke Tadaima",
+    "author": "feel.",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.65,
+    "year": 2013
+  },
+  {
+    "title": "You and Me.",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Romance",
+    "score": 7.65,
+    "year": 2011
+  },
+  {
+    "title": "The World God Only Knows",
+    "author": "Manglobe",
+    "genres": "Comedy, Romance, Supernatural",
+    "score": 7.65,
+    "year": 2010
+  },
+  {
+    "title": "Grimgar: Ashes and Illusions",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Drama, Fantasy",
+    "score": 7.65,
+    "year": 2016
+  },
+  {
+    "title": "Fairy Tail Series 2",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.65,
+    "year": 2014
+  },
+  {
+    "title": "The Heroic Legend of Arslan",
+    "author": "SANZIGEN",
+    "genres": "Action, Adventure, Drama, Fantasy",
+    "score": 7.65,
+    "year": 2015
+  },
+  {
+    "title": "The Quintessential Quintuplets",
+    "author": "Tezuka Productions",
+    "genres": "Comedy, Romance",
+    "score": 7.65,
+    "year": 2019
+  },
+  {
+    "title": "Hayate the Combat Butler!!",
+    "author": "J.C.Staff",
+    "genres": "Action, Comedy, Romance",
+    "score": 7.66,
+    "year": 2009
+  },
+  {
+    "title": "The Masterful Cat Is Depressed Again Today",
+    "author": "GoHands",
+    "genres": "Comedy, Supernatural",
+    "score": 7.66,
+    "year": 2023
+  },
+  {
+    "title": "Chibi Maruko-chan",
+    "author": "Nippon Animation",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.66,
+    "year": 1990
+  },
+  {
+    "title": "Cardcaptor Sakura: Clear Card",
+    "author": "Madhouse",
+    "genres": "Adventure, Comedy, Fantasy, Romance",
+    "score": 7.66,
+    "year": 2018
+  },
+  {
+    "title": "ACCA: 13-Territory Inspection Dept.",
+    "author": "Madhouse",
+    "genres": "Drama, Fantasy, Mystery",
+    "score": 7.66,
+    "year": 2017
+  },
+  {
+    "title": "Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!",
+    "author": "Satelight",
+    "genres": "Boys Love, Comedy, Supernatural",
+    "score": 7.66,
+    "year": 2024
+  },
+  {
+    "title": "A Certain Scientific Railgun",
+    "author": "J.C.Staff",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 7.66,
+    "year": 2009
+  },
+  {
+    "title": "The Vision of Escaflowne",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Fantasy, Romance, Suspense",
+    "score": 7.66,
+    "year": 1996
+  },
+  {
+    "title": "My Bride is a Mermaid",
+    "author": "Gonzo",
+    "genres": "Comedy, Fantasy, Romance",
+    "score": 7.66,
+    "year": 2007
+  },
+  {
+    "title": "Banner of the Stars",
+    "author": "Sunrise",
+    "genres": "Action, Romance, Sci-Fi",
+    "score": 7.66,
+    "year": 2000
+  },
+  {
+    "title": "Black Butler",
+    "author": "A-1 Pictures",
+    "genres": "Action, Fantasy, Mystery",
+    "score": 7.66,
+    "year": 2008
+  },
+  {
+    "title": "Mysterious Play",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Fantasy, Romance",
+    "score": 7.61,
+    "year": 1995
+  },
+  {
+    "title": "Neuro: Supernatural Detective",
+    "author": "Madhouse",
+    "genres": "Comedy, Mystery, Supernatural",
+    "score": 7.58,
+    "year": 2007
+  },
+  {
+    "title": "Hell Teacher Nube",
+    "author": "Toei Animation",
+    "genres": "Adventure, Comedy, Horror, Romance, Supernatural",
+    "score": 7.58,
+    "year": 1996
+  },
+  {
+    "title": "Ga-Rei-Zero",
+    "author": "AIC Spirits",
+    "genres": "Action, Supernatural, Suspense",
+    "score": 7.58,
+    "year": 2008
+  },
+  {
+    "title": "Fairy Tail Final Series",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.58,
+    "year": 2018
+  },
+  {
+    "title": "Bartender: Glass of God",
+    "author": "Liber",
+    "genres": "Drama, Gourmet",
+    "score": 7.58,
+    "year": 2024
+  },
+  {
+    "title": "Arknights: Perish in Frost",
+    "author": "Yostar Pictures",
+    "genres": "Action, Fantasy",
+    "score": 7.58,
+    "year": 2023
+  },
+  {
+    "title": "Yume-iro Pâtissière SP Professional",
+    "author": "Studio Hibari",
+    "genres": "Gourmet, Slice of Life",
+    "score": 7.58,
+    "year": 2010
+  },
+  {
+    "title": "World Trigger",
+    "author": "Toei Animation",
+    "genres": "Action, Sci-Fi",
+    "score": 7.58,
+    "year": 2014
+  },
+  {
+    "title": "Sword Art Online: Alicization - War of Underworld",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.58,
+    "year": 2019
+  },
+  {
+    "title": "The Duke of Death and His Maid Season 2",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Supernatural",
+    "score": 7.58,
+    "year": 2023
+  },
+  {
+    "title": "Wonder Egg Priority",
+    "author": "CloverWorks",
+    "genres": "Drama, Fantasy, Suspense",
+    "score": 7.59,
+    "year": 2021
+  },
+  {
+    "title": "TONIKAWA: Over The Moon For You Season 2",
+    "author": "Seven Arcs",
+    "genres": "Comedy, Romance",
+    "score": 7.59,
+    "year": 2023
+  },
+  {
+    "title": "The Slime Diaries",
+    "author": "8bit",
+    "genres": "Comedy, Fantasy",
+    "score": 7.59,
+    "year": 2021
+  },
+  {
+    "title": "The World is Still Beautiful",
+    "author": "Pierrot",
+    "genres": "Adventure, Fantasy, Romance",
+    "score": 7.59,
+    "year": 2014
+  },
+  {
+    "title": "Mobile Fighter G Gundam",
+    "author": "Sunrise",
+    "genres": "Action, Drama, Romance, Sci-Fi",
+    "score": 7.59,
+    "year": 1994
+  },
+  {
+    "title": "Kekkaishi",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 7.59,
+    "year": 2006
+  },
+  {
+    "title": "Blood Blockade Battlefront",
+    "author": "Bones",
+    "genres": "Action, Fantasy",
+    "score": 7.59,
+    "year": 2015
+  },
+  {
+    "title": "His and Her Circumstances",
+    "author": "Gainax",
+    "genres": "Comedy, Drama, Romance",
+    "score": 7.59,
+    "year": 1998
+  },
+  {
+    "title": "Stars Align",
+    "author": "8bit",
+    "genres": "Drama, Sports",
+    "score": 7.59,
+    "year": 2019
+  },
+  {
+    "title": "Hana Yori Dango",
+    "author": "Toei Animation",
+    "genres": "Drama, Romance",
+    "score": 7.59,
+    "year": 1996
+  },
+  {
+    "title": "Chuuka Ichiban!",
+    "author": "Nippon Animation",
+    "genres": "Action, Comedy, Drama, Gourmet",
+    "score": 7.59,
+    "year": 1997
+  },
+  {
+    "title": "Akudama Drive",
+    "author": "Pierrot",
+    "genres": "Action, Sci-Fi, Suspense",
+    "score": 7.59,
+    "year": 2020
+  },
+  {
+    "title": "Now and Then, Here and There",
+    "author": "AIC",
+    "genres": "Adventure, Drama, Fantasy, Sci-Fi",
+    "score": 7.6,
+    "year": 1999
+  },
+  {
+    "title": "Hime-chan no Ribbon",
+    "author": "Gallop",
+    "genres": "Comedy, Fantasy, Romance",
+    "score": 7.6,
+    "year": 1992
+  },
+  {
+    "title": "Full Metal Panic!",
+    "author": "Gonzo",
+    "genres": "Action, Comedy, Sci-Fi",
+    "score": 7.6,
+    "year": 2002
+  },
+  {
+    "title": "Bokurano",
+    "author": "Gonzo",
+    "genres": "Action, Drama, Sci-Fi, Suspense",
+    "score": 7.6,
+    "year": 2007
+  },
+  {
+    "title": "Tomorrow's Nadja",
+    "author": "Toei Animation",
+    "genres": "Adventure, Drama, Romance",
+    "score": 7.6,
+    "year": 2003
+  },
+  {
+    "title": "Encouragement of Climb Season 3",
+    "author": "8bit",
+    "genres": "Adventure, Slice of Life",
+    "score": 7.6,
+    "year": 2018
+  },
+  {
+    "title": "White Album 2",
+    "author": "Satelight",
+    "genres": "Drama, Romance",
+    "score": 7.6,
+    "year": 2013
+  },
+  {
+    "title": "The Duke of Death and His Maid",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Supernatural",
+    "score": 7.6,
+    "year": 2021
+  },
+  {
+    "title": "Prison School",
+    "author": "J.C.Staff",
+    "genres": "Comedy, Ecchi",
+    "score": 7.6,
+    "year": 2015
+  },
+  {
+    "title": "Kino's Journey -the Beautiful World- the Animated Series",
+    "author": "Lerche",
+    "genres": "Adventure, Drama, Fantasy",
+    "score": 7.6,
+    "year": 2017
+  },
+  {
+    "title": "Symphogear AXZ",
+    "author": "Satelight",
+    "genres": "Action, Sci-Fi",
+    "score": 7.61,
+    "year": 2017
+  },
+  {
+    "title": "Nura: Rise of the Yokai Clan",
+    "author": "Studio Deen",
+    "genres": "Action, Supernatural",
+    "score": 7.61,
+    "year": 2010
+  },
+  {
+    "title": "Magical Circle Guru Guru",
+    "author": "Nippon Animation",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.61,
+    "year": 1994
+  },
+  {
+    "title": "Junjo Romantica 3",
+    "author": "Studio Deen",
+    "genres": "Boys Love, Comedy, Drama",
+    "score": 7.61,
+    "year": 2015
+  },
+  {
+    "title": "Hell Girl: Three Vessels",
+    "author": "Studio Deen",
+    "genres": "Horror, Mystery, Supernatural",
+    "score": 7.61,
+    "year": 2008
+  },
+  {
+    "title": "Hell Girl",
+    "author": "Studio Deen",
+    "genres": "Horror, Mystery, Supernatural, Suspense",
+    "score": 7.61,
+    "year": 2005
+  },
+  {
+    "title": "Hakkenden -Eight Dogs of the East- Season 2",
+    "author": "Studio Deen",
+    "genres": "Action, Fantasy, Mystery",
+    "score": 7.61,
+    "year": 2013
+  },
+  {
+    "title": "The Great Passage",
+    "author": "Zexcs",
+    "genres": "Award Winning, Drama, Romance",
+    "score": 7.61,
+    "year": 2016
+  },
+  {
+    "title": "Emma: A Victorian Romance",
+    "author": "Pierrot",
+    "genres": "Drama, Romance",
+    "score": 7.61,
+    "year": 2005
+  },
+  {
+    "title": "Chrono Crusade",
+    "author": "Gonzo",
+    "genres": "Action, Romance, Supernatural",
+    "score": 7.61,
+    "year": 2003
+  },
+  {
+    "title": "Blood+",
+    "author": "Production I.G",
+    "genres": "Action, Drama, Horror, Mystery, Supernatural",
+    "score": 7.61,
+    "year": 2005
+  },
+  {
+    "title": "Akiba Maid War",
+    "author": "P.A. Works",
+    "genres": "Action, Comedy",
+    "score": 7.61,
+    "year": 2022
+  },
+  {
+    "title": "Star Blazers: The Quest for Iscandar",
+    "author": "Group TAC",
+    "genres": "Action, Adventure, Award Winning, Drama, Sci-Fi",
+    "score": 7.61,
+    "year": 1974
+  },
+  {
+    "title": "The Trapp Family Story",
+    "author": "Nippon Animation",
+    "genres": "Drama, Romance",
+    "score": 7.61,
+    "year": 1991
+  },
+  {
+    "title": "THE IDOLM@STER",
+    "author": "A-1 Pictures",
+    "genres": "Comedy, Drama",
+    "score": 7.61,
+    "year": 2011
+  },
+  {
+    "title": "Tegami Bachi: Letter Bee",
+    "author": "Pierrot Plus",
+    "genres": "Adventure, Fantasy",
+    "score": 7.61,
+    "year": 2009
+  },
+  {
+    "title": "Soukyuu no Fafner: Dead Aggressor - Exodus Part 2",
+    "author": "I.Gzwei",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.61,
+    "year": 2015
+  },
+  {
+    "title": "Utawarerumono",
+    "author": "OLM",
+    "genres": "Action, Drama, Fantasy, Sci-Fi",
+    "score": 7.62,
+    "year": 2006
+  },
+  {
+    "title": "Rage of Bahamut: Genesis",
+    "author": "MAPPA",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.62,
+    "year": 2014
+  },
+  {
+    "title": "Rozen Maiden: Träumend",
+    "author": "Nomad",
+    "genres": "Action, Comedy, Drama, Fantasy",
+    "score": 7.62,
+    "year": 2005
+  },
+  {
+    "title": "Seraph of the End: Battle in Nagoya",
+    "author": "Wit Studio",
+    "genres": "Action, Drama, Fantasy",
+    "score": 7.62,
+    "year": 2015
+  },
+  {
+    "title": "Orange",
+    "author": "Telecom Animation Film",
+    "genres": "Drama, Romance, Sci-Fi",
+    "score": 7.62,
+    "year": 2016
+  },
+  {
+    "title": "Master Keaton",
+    "author": "Madhouse",
+    "genres": "Adventure, Drama, Mystery",
+    "score": 7.62,
+    "year": 1998
+  },
+  {
+    "title": "Mashle: Magic and Muscles",
+    "author": "A-1 Pictures",
+    "genres": "Action, Comedy, Fantasy",
+    "score": 7.62,
+    "year": 2023
+  },
+  {
+    "title": "Kyou kara Maou!",
+    "author": "Studio Deen",
+    "genres": "Adventure, Comedy, Fantasy",
+    "score": 7.62,
+    "year": 2004
+  },
+  {
+    "title": "School-Live!",
+    "author": "Lerche",
+    "genres": "Horror, Mystery, Slice of Life, Supernatural, Suspense",
+    "score": 7.62,
+    "year": 2015
+  },
+  {
+    "title": "The Idaten Deities Know Only Peace",
+    "author": "MAPPA",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.63,
+    "year": 2021
+  },
+  {
+    "title": "Flip Flappers",
+    "author": "Studio 3Hz",
+    "genres": "Adventure, Comedy, Fantasy, Sci-Fi",
+    "score": 7.63,
+    "year": 2016
+  },
+  {
+    "title": "Getbackers",
+    "author": "Studio Deen",
+    "genres": "Action, Mystery, Supernatural",
+    "score": 7.57,
+    "year": 2002
+  },
+  {
+    "title": "You're Under Arrest (1996)",
+    "author": "Studio Deen",
+    "genres": "Action, Comedy",
+    "score": 7.55,
+    "year": 1996
+  },
+  {
+    "title": "Shonen Onmyoji",
+    "author": "Studio Deen",
+    "genres": "Action, Fantasy",
+    "score": 7.54,
+    "year": 2006
+  },
+  {
+    "title": "Secret of Cerulean Sand",
+    "author": "Telecom Animation Film",
+    "genres": "Adventure, Sci-Fi",
+    "score": 7.54,
+    "year": 2002
+  },
+  {
+    "title": "Motto! Ojamajo Doremi",
+    "author": "Toei Animation",
+    "genres": "Comedy, Fantasy",
+    "score": 7.54,
+    "year": 2001
+  },
+  {
+    "title": "Kakuriyo: Bed and Breakfast for Spirits",
+    "author": "Gonzo",
+    "genres": "Drama, Fantasy, Gourmet, Romance",
+    "score": 7.54,
+    "year": 2018
+  },
+  {
+    "title": "Shakugan no Shana: Season II",
+    "author": "J.C.Staff",
+    "genres": "Action, Drama, Fantasy, Romance",
+    "score": 7.55,
+    "year": 2007
+  },
+  {
+    "title": "Re:CREATORS",
+    "author": "TROYCA",
+    "genres": "Action, Fantasy",
+    "score": 7.55,
+    "year": 2017
+  },
+  {
+    "title": "Ojamajo Doremi Sharp",
+    "author": "Toei Animation",
+    "genres": "Comedy, Fantasy",
+    "score": 7.55,
+    "year": 2000
+  },
+  {
+    "title": "The Daughter of 20 Faces",
+    "author": "Bones",
+    "genres": "Action, Adventure, Mystery",
+    "score": 7.55,
+    "year": 2008
+  },
+  {
+    "title": "Moyashimon",
+    "author": "Telecom Animation Film",
+    "genres": "Comedy, Gourmet, Supernatural",
+    "score": 7.55,
+    "year": 2007
+  },
+  {
+    "title": "Minami-ke Okaeri",
+    "author": "asread.",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.55,
+    "year": 2009
+  },
+  {
+    "title": "Zatch Bell!",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.55,
+    "year": 2003
+  },
+  {
+    "title": "Kiratto Pri☆chan Season 2",
+    "author": "Tatsunoko Production",
+    "genres": "Comedy, Slice of Life",
+    "score": 7.55,
+    "year": 2019
+  },
+  {
+    "title": "Kemono Friends",
+    "author": "Yaoyorozu",
+    "genres": "Adventure, Award Winning, Comedy, Fantasy",
+    "score": 7.55,
+    "year": 2017
+  },
+  {
+    "title": "Tower of God",
+    "author": "Telecom Animation Film",
+    "genres": "Action, Adventure, Drama, Fantasy, Mystery",
+    "score": 7.55,
+    "year": 2020
+  },
+  {
+    "title": "K: Return of Kings",
+    "author": "GoHands",
+    "genres": "Action, Fantasy",
+    "score": 7.55,
+    "year": 2015
+  },
+  {
+    "title": "Hungry Heart: Wild Striker",
+    "author": "Nippon Animation",
+    "genres": "Comedy, Slice of Life, Sports",
+    "score": 7.55,
+    "year": 2002
+  },
+  {
+    "title": "GUGURE! KOKKURI-SAN",
+    "author": "TMS Entertainment",
+    "genres": "Comedy, Supernatural",
+    "score": 7.55,
+    "year": 2014
+  },
+  {
+    "title": "Love, Chunibyo & Other Delusions!: Heart Throb",
+    "author": "Kyoto Animation",
+    "genres": "Comedy, Romance",
+    "score": 7.55,
+    "year": 2014
+  },
+  {
+    "title": "Little Women II: Jo's Boys",
+    "author": "Nippon Animation",
+    "genres": "Drama, Slice of Life",
+    "score": 7.55,
+    "year": 1993
+  },
+  {
+    "title": "Tsuredure Children",
+    "author": "Studio Gokumi",
+    "genres": "Comedy, Romance",
+    "score": 7.55,
+    "year": 2017
+  },
+  {
+    "title": "Altair: A Record of Battles",
+    "author": "MAPPA",
+    "genres": "Adventure, Drama, Fantasy",
+    "score": 7.55,
+    "year": 2017
+  },
+  {
+    "title": "Encouragement of Climb Season 2",
+    "author": "8bit",
+    "genres": "Adventure, Slice of Life",
+    "score": 7.56,
+    "year": 2014
+  },
+  {
+    "title": "Valkyria Chronicles",
+    "author": "A-1 Pictures",
+    "genres": "Action, Romance",
+    "score": 7.56,
+    "year": 2009
+  },
+  {
+    "title": "The Weakest Tamer Began a Journey to Pick Up Trash",
+    "author": "Studio Massket",
+    "genres": "Adventure, Fantasy",
+    "score": 7.56,
+    "year": 2024
+  },
+  {
+    "title": "Pokémon Journeys: The Series",
+    "author": "OLM",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.56,
+    "year": 2019
+  },
+  {
+    "title": "No. 6",
+    "author": "Bones",
+    "genres": "Action, Drama, Mystery, Sci-Fi",
+    "score": 7.56,
+    "year": 2011
+  },
+  {
+    "title": "Nisekoi: False Love",
+    "author": "Shaft",
+    "genres": "Comedy, Romance",
+    "score": 7.56,
+    "year": 2014
+  },
+  {
+    "title": "Wandering Witch: The Journey of Elaina",
+    "author": "C2C",
+    "genres": "Adventure, Fantasy",
+    "score": 7.56,
+    "year": 2020
+  },
+  {
+    "title": "Log Horizon 2",
+    "author": "Studio Deen",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.56,
+    "year": 2014
+  },
+  {
+    "title": "Kubo Won't Let Me Be Invisible",
+    "author": "PINE JAM",
+    "genres": "Comedy, Romance",
+    "score": 7.56,
+    "year": 2023
+  },
+  {
+    "title": "Mysterious Thief Saint Tail",
+    "author": "TMS Entertainment",
+    "genres": "Adventure, Romance",
+    "score": 7.56,
+    "year": 1995
+  },
+  {
+    "title": "Farming Life in Another World",
+    "author": "Zero-G",
+    "genres": "Fantasy, Slice of Life",
+    "score": 7.56,
+    "year": 2023
+  },
+  {
+    "title": "Hakuoki: Demon of the Fleeting Blossom - Record of the Jade Blood",
+    "author": "Studio Deen",
+    "genres": "Action, Drama, Supernatural",
+    "score": 7.56,
+    "year": 2010
+  },
+  {
+    "title": "Arakawa Under the Bridge",
+    "author": "Shaft",
+    "genres": "Comedy, Romance",
+    "score": 7.56,
+    "year": 2010
+  },
+  {
+    "title": "Red Riding Hood Chacha",
+    "author": "Gallop",
+    "genres": "Adventure, Comedy, Fantasy, Romance",
+    "score": 7.56,
+    "year": 1994
+  },
+  {
+    "title": "Fist of the North Star 2",
+    "author": "Toei Animation",
+    "genres": "Action, Drama, Sci-Fi",
+    "score": 7.57,
+    "year": 1987
+  },
+  {
+    "title": "The Morose Mononokean II",
+    "author": "Pierrot Plus",
+    "genres": "Comedy, Supernatural",
+    "score": 7.57,
+    "year": 2019
+  },
+  {
+    "title": "Fairy Tail",
+    "author": "Satelight",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.57,
+    "year": 2009
+  },
+  {
+    "title": "Dragon Quest: Dai no Daibouken (TV)",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.57,
+    "year": 1991
+  },
+  {
+    "title": "The Wrong Way to Use Healing Magic",
+    "author": "Shin-Ei Animation",
+    "genres": "Action, Fantasy",
+    "score": 7.57,
+    "year": 2024
+  },
+  {
+    "title": "Candy Candy",
+    "author": "Toei Animation",
+    "genres": "Drama, Romance",
+    "score": 7.57,
+    "year": 1976
+  },
+  {
+    "title": "Ajin: Demi-Human 2nd Season",
+    "author": "Polygon Pictures",
+    "genres": "Action, Horror, Mystery, Supernatural",
+    "score": 7.57,
+    "year": 2016
+  },
+  {
+    "title": "YuruYuri: Happy Go Lily",
+    "author": "Doga Kobo",
+    "genres": "Award Winning, Comedy, Girls Love",
+    "score": 7.57,
+    "year": 2011
+  },
+  {
+    "title": "Ushio & Tora (2015)",
+    "author": "MAPPA",
+    "genres": "Action, Adventure, Supernatural",
+    "score": 7.57,
+    "year": 2015
+  },
+  {
+    "title": "UFO Robo Grendizer",
+    "author": "Toei Animation",
+    "genres": "Action, Sci-Fi",
+    "score": 7.57,
+    "year": 1975
+  },
+  {
+    "title": "Tsubasa RESERVoir CHRoNiCLE Season Two",
+    "author": "Bee Train",
+    "genres": "Action, Adventure, Drama, Fantasy, Romance",
+    "score": 7.57,
+    "year": 2006
+  },
+  {
+    "title": "Tada Never Falls in Love",
+    "author": "Doga Kobo",
+    "genres": "Comedy, Romance",
+    "score": 7.57,
+    "year": 2018
+  },
+  {
+    "title": "Sword Art Online: Alicization",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.57,
+    "year": 2018
+  },
+  {
+    "title": "RADIANT Season 2",
+    "author": "Lerche",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.57,
+    "year": 2019
+  },
+  {
+    "title": "Pokémon: To Be a Pokémon Master",
+    "author": "OLM",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.57,
+    "year": 2023
+  },
+  {
+    "title": "Perrine Monogatari",
+    "author": "Nippon Animation",
+    "genres": "Drama, Slice of Life",
+    "score": 7.57,
+    "year": 1978
+  },
+  {
+    "title": "Noein: to your other self",
+    "author": "Satelight",
+    "genres": "Adventure, Drama, Sci-Fi",
+    "score": 7.57,
+    "year": 2005
+  },
+  {
+    "title": "The Seven Deadly Sins: Revival of the Commandments",
+    "author": "A-1 Pictures",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.57,
+    "year": 2018
+  },
+  {
+    "title": "Magical★Taruruuto-kun",
+    "author": "Toei Animation",
+    "genres": "Adventure, Comedy, Ecchi, Fantasy",
+    "score": 7.57,
+    "year": 1990
+  },
+  {
+    "title": "Romeo x Juliet",
+    "author": "Gonzo",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.58,
+    "year": 2007
+  },
+  {
+    "title": "Ragna Crimson",
+    "author": "SILVER LINK.",
+    "genres": "Action, Fantasy",
+    "score": 7.58,
+    "year": 2023
+  },
+  {
+    "title": "Nobunaga Concerto",
+    "author": "Fuji TV",
+    "genres": "Comedy, Romance",
+    "score": 7.53,
+    "year": 2014
+  },
+  {
+    "title": "Recovery of an MMO Junkie",
+    "author": "Signal.MD",
+    "genres": "Comedy, Romance",
+    "score": 7.53,
+    "year": 2017
+  },
+  {
+    "title": "Raven of the Inner Palace",
+    "author": "Bandai Namco Pictures",
+    "genres": "Fantasy, Mystery",
+    "score": 7.53,
+    "year": 2022
+  },
+  {
+    "title": "Kimagure Orange Road",
+    "author": "Pierrot",
+    "genres": "Comedy, Drama, Romance",
+    "score": 7.53,
+    "year": 1987
+  },
+  {
+    "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+    "author": "SILVER LINK.",
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "score": 7.53,
+    "year": 2020
+  },
+  {
+    "title": "Funny Faces in High School",
+    "author": "Gallop",
+    "genres": "Comedy, Romance",
+    "score": 7.53,
+    "year": 1985
+  },
+  {
+    "title": "Giant Killing",
+    "author": "Studio Deen",
+    "genres": "Drama, Sports",
+    "score": 7.53,
+    "year": 2010
+  },
+  {
+    "title": "Interviews With Monster Girls",
+    "author": "A-1 Pictures",
+    "genres": "Comedy, Fantasy",
+    "score": 7.53,
+    "year": 2017
+  },
+  {
+    "title": "Black Jack 21",
+    "author": "Tezuka Productions",
+    "genres": "Action, Drama",
+    "score": 7.53,
+    "year": 2006
+  },
+  {
+    "title": "Sweetness & Lightning",
+    "author": "TMS Entertainment",
+    "genres": "Gourmet, Slice of Life",
+    "score": 7.53,
+    "year": 2016
+  },
+  {
+    "title": "Saiyuki",
+    "author": "Pierrot",
+    "genres": "Action, Adventure, Drama, Fantasy",
+    "score": 7.54,
+    "year": 2000
+  },
+  {
+    "title": "Fantastic Children",
+    "author": "Nippon Animation",
+    "genres": "Adventure, Fantasy, Mystery, Romance, Sci-Fi, Suspense",
+    "score": 7.54,
+    "year": 2004
+  },
+  {
+    "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+    "author": "J.C.Staff",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.54,
+    "year": 2015
+  },
+  {
+    "title": "Cosmic Baton Girl Comet-san☆",
+    "author": "Nippon Animation",
+    "genres": "Adventure, Comedy, Drama, Sci-Fi",
+    "score": 7.54,
+    "year": 2001
+  },
+  {
+    "title": "Basilisk",
+    "author": "Gonzo",
+    "genres": "Action, Drama, Romance",
+    "score": 7.54,
+    "year": 2005
+  },
+  {
+    "title": "Ah! My Goddess: Flights of Fancy",
+    "author": "AIC",
+    "genres": "Comedy, Romance, Supernatural",
+    "score": 7.54,
+    "year": 2006
+  },
+  {
+    "title": "You're Being Summoned, Azazel Z",
+    "author": "Production I.G",
+    "genres": "Comedy, Supernatural",
+    "score": 7.54,
+    "year": 2013
+  },
+  {
+    "title": "Yamada-kun and the Seven Witches",
+    "author": "LIDENFILMS",
+    "genres": "Comedy, Mystery, Romance, Supernatural",
+    "score": 7.54,
+    "year": 2015
+  },
+  {
+    "title": "Sound of the Sky",
+    "author": "A-1 Pictures",
+    "genres": "Sci-Fi, Slice of Life",
+    "score": 7.54,
+    "year": 2010
+  },
+  {
+    "title": "Why Raeliana Ended up at the Duke's Mansion",
+    "author": "Typhoon Graphics",
+    "genres": "Fantasy, Romance",
+    "score": 7.51,
+    "year": 2023
+  },
+  {
+    "title": "R.O.D -The TV-",
+    "author": "J.C.Staff",
+    "genres": "Action, Adventure, Comedy, Drama, Sci-Fi",
+    "score": 7.52,
+    "year": 2003
+  },
+  {
+    "title": "One Punch Man Season 2",
+    "author": "J.C.Staff",
+    "genres": "Action, Comedy",
+    "score": 7.52,
+    "year": 2019
+  },
+  {
+    "title": "7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!",
+    "author": "Studio Kai",
+    "genres": "Fantasy, Romance",
+    "score": 7.52,
+    "year": 2024
+  },
+  {
+    "title": "Iroduku: The World in Colors",
+    "author": "P.A. Works",
+    "genres": "Drama, Fantasy, Romance",
+    "score": 7.52,
+    "year": 2018
+  },
+  {
+    "title": "Cells at Work! CODE BLACK!",
+    "author": "LIDENFILMS",
+    "genres": "Action, Drama",
+    "score": 7.52,
+    "year": 2021
+  },
+  {
+    "title": "Golgo 13",
+    "author": "The Answer Studio",
+    "genres": "Action, Adventure, Drama, Suspense",
+    "score": 7.52,
+    "year": 2008
+  },
+  {
+    "title": "Ganbare Genki",
+    "author": "Toei Animation",
+    "genres": "Comedy, Sports",
+    "score": 7.52,
+    "year": 1980
+  },
+  {
+    "title": "Nadia: The Secret of Blue Water",
+    "author": "Gainax",
+    "genres": "Adventure, Comedy, Romance, Sci-Fi",
+    "score": 7.52,
+    "year": 1990
+  },
+  {
+    "title": "Yawara!",
+    "author": "Madhouse",
+    "genres": "Comedy, Romance, Sports",
+    "score": 7.52,
+    "year": 1989
+  },
+  {
+    "title": "Tsubasa RESERVoir CHRoNiCLE",
+    "author": "Bee Train",
+    "genres": "Action, Adventure, Fantasy, Romance",
+    "score": 7.52,
+    "year": 2005
+  },
+  {
+    "title": "A Certain Magical Index II",
+    "author": "J.C.Staff",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 7.52,
+    "year": 2010
+  },
+  {
+    "title": "Space Patrol Luluco",
+    "author": "Trigger",
+    "genres": "Action, Adventure, Comedy, Sci-Fi",
+    "score": 7.53,
+    "year": 2016
+  },
+  {
+    "title": "The Big O",
+    "author": "Sunrise",
+    "genres": "Action, Mystery, Sci-Fi",
+    "score": 7.53,
+    "year": 1999
+  },
+  {
+    "title": "Reincarnated as a Sword",
+    "author": "C2C",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.53,
+    "year": 2022
+  },
+  {
+    "title": "Lady Jewelpet",
+    "author": "Studio Comet",
+    "genres": "Fantasy, Romance",
+    "score": 7.5,
+    "year": 2014
+  },
+  {
+    "title": "Ginga Hyouryuu Vifam",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Sci-Fi",
+    "score": 7.5,
+    "year": 1983
+  },
+  {
+    "title": "Flying Witch",
+    "author": "J.C.Staff",
+    "genres": "Slice of Life, Supernatural",
+    "score": 7.5,
+    "year": 2016
+  },
+  {
+    "title": "The Heroic Legend of Arslan: Dust Storm Dance",
+    "author": "LIDENFILMS",
+    "genres": "Action, Adventure, Drama, Fantasy",
+    "score": 7.5,
+    "year": 2016
+  },
+  {
+    "title": "The Ping-Pong Club",
+    "author": "Grouper Productions",
+    "genres": "Comedy, Ecchi",
+    "score": 7.51,
+    "year": 1995
+  },
+  {
+    "title": "Heroic Age",
+    "author": "Xebec",
+    "genres": "Action, Sci-Fi",
+    "score": 7.51,
+    "year": 2007
+  },
+  {
+    "title": "Hayate the Combat Butler",
+    "author": "SynergySP",
+    "genres": "Action, Comedy, Romance",
+    "score": 7.51,
+    "year": 2007
+  },
+  {
+    "title": "The Legend of the Legendary Heroes",
+    "author": "Zexcs",
+    "genres": "Action, Adventure, Fantasy",
+    "score": 7.51,
+    "year": 2010
+  },
+  {
+    "title": "Casshern Sins",
+    "author": "Madhouse",
+    "genres": "Action, Adventure, Drama, Sci-Fi",
+    "score": 7.51,
+    "year": 2008
+  },
+  {
+    "title": "Baka & Test - Summon the Beasts",
+    "author": "SILVER LINK.",
+    "genres": "Comedy, Romance",
+    "score": 7.51,
+    "year": 2010
+  },
+  {
+    "title": "Zombie Land Saga",
+    "author": "MAPPA",
+    "genres": "Award Winning, Comedy, Supernatural",
+    "score": 7.51,
+    "year": 2018
+  },
+  {
+    "title": "You're Being Summoned, Azazel",
+    "author": "Production I.G",
+    "genres": "Comedy, Supernatural",
+    "score": 7.51,
+    "year": 2011
+  },
+  {
+    "title": "Utawarerumono: Mask of Truth",
+    "author": "White Fox",
+    "genres": "Action, Drama, Fantasy",
+    "score": 7.51,
+    "year": 2022
+  },
+  {
+    "title": "Toriko",
+    "author": "Toei Animation",
+    "genres": "Action, Adventure, Comedy, Fantasy, Gourmet",
+    "score": 7.51,
+    "year": 2011
+  },
+  {
+    "title": "The Flowers of Hard Blood",
+    "author": "Studio Deen",
+    "genres": "Drama, Mystery, Suspense",
+    "score": 7.51,
+    "year": 2007
+  },
+  {
+    "title": "Shakugan no Shana: Season III",
+    "author": "J.C.Staff",
+    "genres": "Action, Drama, Fantasy, Romance",
+    "score": 7.51,
+    "year": 2011
+  },
+  {
+    "title": "Oban Star-Racers",
+    "author": "HAL Film Maker",
+    "genres": "Action, Adventure, Sci-Fi",
+    "score": 7.51,
+    "year": 2006
+  },
+  {
+    "title": "NieR:Automata Ver1.1a",
+    "author": "A-1 Pictures",
+    "genres": "Action, Fantasy, Sci-Fi",
+    "score": 7.51,
+    "year": 2023
+  },
+  {
+    "title": "Persona 4 the Animation",
+    "author": "AIC ASTA",
+    "genres": "Action, Mystery, Sci-Fi, Supernatural",
+    "score": 7.51,
+    "year": 2011
+  },
+  {
+    "title": "Magic Knight Rayearth II",
+    "author": "TMS Entertainment",
+    "genres": "Action, Adventure, Drama, Fantasy, Romance",
+    "score": 7.51,
+    "year": 1995
+  },
+  {
+    "title": "Elfen Lied",
+    "author": "Arms",
+    "genres": "Action, Drama, Horror, Romance, Supernatural, Suspense",
+    "score": 7.47,
+    "year": 2004
+  },
+  {
+    "title": "Voltes V",
+    "author": "Sunrise",
+    "genres": "Action, Adventure, Drama, Sci-Fi",
+    "score": 7.47,
+    "year": 1977
+  },
+  {
+    "title": "Another",
+    "author": "P.A. Works",
+    "genres": "Horror, Mystery, Supernatural",
+    "score": 7.47,
+    "year": 2012
+  },
+  {
+    "title": "Akame ga Kill!",
+    "author": "White Fox",
+    "genres": "Action, Fantasy",
+    "score": 7.47,
+    "year": 2014
+  },
+  {
+    "title": "Place to Place",
+    "author": "AIC",
+    "genres": "Comedy, Romance",
+    "score": 7.47,
+    "year": 2012
+  },
+  {
+    "title": "Future GPX Cyber Formula",
+    "author": "Sunrise",
+    "genres": "Adventure, Sci-Fi",
+    "score": 7.48,
+    "year": 1991
+  }
+]
